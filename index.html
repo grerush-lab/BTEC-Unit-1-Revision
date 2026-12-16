@@ -1,0 +1,792 @@
+<meta charset="utf-8">
+<title>Unit 1 Revision Hub</title>
+<meta name="claude:search" content="A revision hub for the BTEC Level 3 Creative Digital Media Production Unit 1 Media Representations exam. Students work through topic notes for every area of the specification, theorist cards, key-term flashcards, quizzes, tap-to-match games and timed exam practice with mark-scheme points. Dark ink and gold design like a study guide.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study tool, confident
+   IDEA a printed revision guide: ink cover, gold tabs, paper pages
+   PICTURE the spec map: every content area as a tile that fills as it is revised
+   COLOUR paper ground, ink, gold lead, brick red for wrong, green for right
+   TYPE Syne display + IBM Plex Sans text, Plex Mono for labels
+   LAYOUT ink header with title and progress; tabs; map grid; stacks on phone */
+:root{color-scheme:light dark;--bg:light-dark(#f4efe4,#12110e);--card:light-dark(#fffdf7,#1c1a16);--ink:light-dark(#14120f,#f1ebdd);--soft:light-dark(#5d574c,#b3ab9b);--line:light-dark(#ddd4c2,#37322a);--gold:#c9a227;--goldd:light-dark(#8a6d0f,#e2c158);--goldbg:light-dark(#f3e6b8,#3a3115);--red:light-dark(#b23a2a,#ec7b69);--redbg:light-dark(#f7dcd5,#3d1d17);--grn:light-dark(#2f7a3c,#7fd08d);--grnbg:light-dark(#dcefdc,#173320);--head:#14120f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--head);color:#f4efe4;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);padding-bottom:0}
+.hd{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:flex-end;justify-content:space-between;padding-bottom:20px}
+h1{font:800 clamp(32px,5vw,50px)/1.05 Syne,sans-serif;letter-spacing:-.02em;margin:0}
+h1 b{color:var(--gold);font-weight:800}
+.sub{font:13px/1.4 "IBM Plex Mono",monospace;color:#cfc6b3;margin-top:8px}
+.prog{display:flex;gap:18px;align-items:center}
+.pnum{font:800 40px/1 Syne,sans-serif;color:var(--gold)}
+.plab{font:13px/1.3 "IBM Plex Mono",monospace;color:#cfc6b3;max-width:12em}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav button{flex:none;background:transparent;color:#e8e0cf;border:0;border-top:3px solid transparent;font:600 15px "IBM Plex Sans",sans-serif;padding:12px 16px;cursor:pointer;border-radius:6px 6px 0 0}
+nav button:hover{background:#2a261f}
+nav button[aria-current=true]{background:var(--bg);color:var(--ink);border-top-color:var(--gold)}
+main{padding-block:28px 64px}
+h2{font:700 clamp(26px,3.4vw,34px)/1.1 Syne,sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+h3{font:700 20px/1.2 Syne,sans-serif;margin:0 0 8px}
+p{margin:0 0 12px}
+.lead{color:var(--soft);max-width:62ch;margin-bottom:20px}
+.mono{font-family:"IBM Plex Mono",monospace;font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.btn{font:600 15px "IBM Plex Sans",sans-serif;background:var(--ink);color:var(--bg);border:0;border-radius:8px;padding:10px 16px;cursor:pointer;min-height:44px}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.gold{background:var(--gold);color:#14120f}
+.btn:focus-visible,nav button:focus-visible,.tile:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.chip{display:inline-block;font:600 12px "IBM Plex Mono",monospace;padding:3px 8px;border-radius:99px;background:var(--goldbg);color:var(--goldd);white-space:nowrap}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* spec map */
+.map{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:8px 0 24px}
+.col h3{font-size:16px;margin:0 0 8px;padding-bottom:6px;border-bottom:3px solid var(--gold)}
+.col h3 span{display:block;font:13px "IBM Plex Mono",monospace;color:var(--soft);font-weight:400}
+.tile{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:8px;cursor:pointer;color:var(--ink);font:500 15px/1.3 "IBM Plex Sans",sans-serif;position:relative;overflow:hidden}
+.tile:hover{border-color:var(--gold)}
+.tile .c{font:600 12px "IBM Plex Mono",monospace;color:var(--goldd)}
+.tile.done{background:var(--goldbg);border-color:var(--gold)}
+.tile.done::after{content:"✓";position:absolute;right:10px;top:8px;font-weight:700;color:var(--goldd)}
+@media(max-width:860px){.map{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.map{grid-template-columns:minmax(0,1fr)}}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:10px;margin-bottom:20px}
+.fact{border-left:3px solid var(--gold);padding:4px 12px}
+.fact b{display:block;font:800 28px/1.1 Syne,sans-serif}
+.fact span{font-size:14px;color:var(--soft)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 13px "IBM Plex Mono",monospace;color:var(--soft)}
+/* topics */
+.split{display:grid;grid-template-columns:260px minmax(0,1fr);gap:24px;align-items:start}
+.side{position:sticky;top:12px;display:flex;flex-direction:column;gap:4px;max-height:calc(100vh - 24px);overflow:auto}
+.side button{text-align:left;background:none;border:0;border-left:3px solid transparent;padding:7px 10px;font:500 15px/1.3 "IBM Plex Sans",sans-serif;color:var(--ink);cursor:pointer;border-radius:0 6px 6px 0}
+.side button:hover{background:var(--card)}
+.side button[aria-current=true]{border-left-color:var(--gold);background:var(--card);font-weight:600}
+.side .c{font:12px "IBM Plex Mono",monospace;color:var(--goldd);display:block}
+@media(max-width:820px){.split{grid-template-columns:minmax(0,1fr)}.side{position:static;flex-direction:row;flex-wrap:wrap;max-height:none}.side button{border:1px solid var(--line);border-radius:8px;background:var(--card);padding:6px 10px}.side .c{display:inline;margin-right:4px}}
+.note ul{margin:0 0 14px;padding-left:20px}
+.note li{margin-bottom:6px}
+.case{border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:6px;padding:12px 14px;margin-bottom:10px;background:var(--card)}
+.case b{display:block;margin-bottom:2px}
+.tip{background:var(--goldbg);border-radius:8px;padding:12px 14px;margin:14px 0}
+.tip b{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--goldd);display:block}
+details{border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin-bottom:8px;background:var(--card)}
+summary{cursor:pointer;font-weight:600}
+details[open] summary{margin-bottom:8px}
+/* flashcards */
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+input[type=search],select,textarea{font:16px "IBM Plex Sans",sans-serif;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:8px;padding:10px 12px}
+input[type=search]{flex:1 1 220px}
+.fc{perspective:1000px;min-height:150px;cursor:pointer}
+.fc .in{position:relative;height:100%;min-height:150px;transition:transform .45s;transform-style:preserve-3d}
+.fc.flip .in{transform:rotateY(180deg)}
+.fc .f,.fc .b{position:absolute;inset:0;backface-visibility:hidden;border-radius:10px;padding:16px;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--line)}
+.fc .f{background:var(--card)}
+.fc .f b{font:700 20px/1.2 Syne,sans-serif}
+.fc .b{background:var(--ink);color:var(--bg);transform:rotateY(180deg);font-size:15px;overflow:auto}
+@media(prefers-reduced-motion:reduce){.fc .in{transition:none}}
+/* quiz */
+.qbox{max-width:760px}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px;border:1.5px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:16px "IBM Plex Sans",sans-serif;cursor:pointer;min-height:44px}
+.opt:hover:not(:disabled){border-color:var(--gold)}
+.opt.ok{background:var(--grnbg);border-color:var(--grn)}
+.opt.no{background:var(--redbg);border-color:var(--red)}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:10px 0 18px}
+.bar i{display:block;height:100%;background:var(--gold);transition:width .3s}
+.big{font:800 clamp(40px,8vw,72px)/1 Syne,sans-serif;color:var(--goldd)}
+/* match */
+.mgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:10px}
+.mi{display:block;width:100%;text-align:left;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:15px/1.35 "IBM Plex Sans",sans-serif;cursor:pointer;margin-bottom:8px;min-height:44px}
+.mi.sel{border-color:var(--gold);background:var(--goldbg)}
+.mi.done{background:var(--grnbg);border-color:var(--grn);cursor:default;opacity:.75}
+.mi.bad{animation:sh .3s}
+@keyframes sh{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.mi.t{font-weight:600}
+/* exam */
+.eq{margin-bottom:14px}
+.eqh{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.marks{font:800 15px Syne,sans-serif;background:var(--ink);color:var(--bg);border-radius:6px;padding:3px 9px;white-space:nowrap}
+.eq .qt{font-weight:600;font-size:17px;margin-bottom:6px}
+.eq .ctx{font-size:14px;color:var(--soft);margin-bottom:10px}
+textarea{width:100%;min-height:120px;resize:vertical;line-height:1.5}
+.timer{font:600 15px "IBM Plex Mono",monospace;white-space:nowrap}
+.timer.low{color:var(--red)}
+.ms li{margin-bottom:5px}
+.gen{background:var(--head);color:#f4efe4;border-radius:12px;padding:22px;margin-bottom:22px}
+.gen .q{font:700 clamp(20px,2.6vw,26px)/1.25 Syne,sans-serif;margin:10px 0 14px;color:#fff}
+.gen .btn{background:var(--gold);color:#14120f}
+.gen .mono{color:#cfc6b3}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;font-weight:600}
+.sect{margin-top:30px}
+.fsb{font:600 14px "IBM Plex Sans",sans-serif;background:transparent;color:#f4efe4;border:1.5px solid var(--gold);border-radius:8px;padding:8px 14px;min-height:40px;cursor:pointer;white-space:nowrap}
+.fsb:hover{background:var(--gold);color:#14120f}
+:root.fs .wrap{max-width:1600px}
+:root.fs body{min-height:100vh}
+.pat{font-size:13px;min-width:720px}
+.pat th,.pat td{padding:6px 8px;border:1px solid var(--line)}
+.pat td button{all:unset;cursor:pointer;display:block;line-height:1.3}
+.pat td button:hover{color:var(--goldd);text-decoration:underline}
+.pat td.C{background:light-dark(#fbf6e6,#221e14)}
+.pat td.A{background:light-dark(#f4e9e4,#2a1c18)}
+.pat td.B{background:light-dark(#e9eff3,#162026)}
+.pat td.D{background:light-dark(#ece9f3,#1e1a28)}
+.key{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;margin:-8px 0 22px}
+.key span::before{content:"";display:inline-block;width:12px;height:12px;border:1px solid var(--line);margin-right:6px;vertical-align:-1px}
+.key .C::before{background:light-dark(#fbf6e6,#221e14)}.key .A::before{background:light-dark(#f4e9e4,#2a1c18)}.key .B::before{background:light-dark(#e9eff3,#162026)}.key .D::before{background:light-dark(#ece9f3,#1e1a28)}
+.gb{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:10px 0}
+.gb div{background:var(--bg);border-radius:6px;padding:4px 6px;text-align:center;font-size:13px}
+.gb b{display:block;font:800 18px Syne,sans-serif}
+.pq .prod{font-size:14px;background:var(--goldbg);border-radius:6px;padding:6px 10px;margin-bottom:8px}
+.lv{width:100%;font-size:14px}
+.lv td:first-child{white-space:nowrap;font-weight:600}
+.exm{border-top:1px solid var(--line);padding-top:10px;margin-top:10px}
+.exm .resp{border-left:3px solid var(--line);padding:6px 12px;font-style:italic;color:var(--soft);margin-top:6px}
+.exm .resp p{margin:0 0 8px}
+.mk{font:800 14px Syne,sans-serif;border-radius:6px;padding:2px 8px;white-space:nowrap}
+.mk.hi{background:var(--grnbg);color:var(--grn)}.mk.lo{background:var(--redbg);color:var(--red)}
+.self{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.self input{width:4.5em;font:16px "IBM Plex Sans",sans-serif;padding:8px;border:1.5px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.sitbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--head);color:#f4efe4;border-radius:10px;padding:12px 16px;margin-bottom:14px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
+.sitbar .timer{font-size:22px;color:var(--gold)}
+.sitbar .btn{min-height:38px;padding:6px 12px}
+.sitbar .btn.alt{color:#f4efe4;border-color:#f4efe4}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.tl li:last-child{border-bottom:0}
+.tl .d{font:600 14px "IBM Plex Mono",monospace;color:var(--goldd)}
+.tl li.past{opacity:.55}
+.tl li.next .d{color:var(--red)}
+.tl small{display:block;color:var(--soft);font-size:14px}
+.watch{font-weight:600;color:var(--goldd);text-decoration:underline;text-underline-offset:2px}
+.watch:hover{color:var(--ink)}
+.bq{margin-bottom:26px}
+.bq h3{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:baseline;border-bottom:3px solid var(--gold);padding-bottom:6px}
+.bq h3 span{font:13px "IBM Plex Mono",monospace;color:var(--soft);font-weight:400}
+.brow{display:grid;grid-template-columns:8.5em 4.5em minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line);align-items:start}
+.brow .src{font:600 13px "IBM Plex Mono",monospace;color:var(--goldd)}
+.brow.old .src{color:var(--soft)}
+.brow .go{all:unset;cursor:pointer;color:var(--goldd);font-weight:600;font-size:14px;text-decoration:underline;margin-left:6px;white-space:nowrap}
+@media(max-width:600px){.brow{grid-template-columns:minmax(0,1fr) auto}.brow .t{grid-column:1/-1}}
+.fab{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:8px;z-index:20}
+.fab button{font:600 15px "IBM Plex Sans",sans-serif;background:var(--head);color:#f4efe4;border:2px solid var(--gold);border-radius:99px;padding:10px 16px;min-height:44px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.fab button:hover{background:var(--gold);color:#14120f}
+.fab button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.kbd{font:600 13px "IBM Plex Mono",monospace;background:var(--goldbg);color:var(--goldd);padding:1px 6px;border-radius:4px}
+</style>
+
+<header class="pad">
+ <div class="wrap">
+  <div class="hd">
+   <div>
+    <h1>Unit 1 <b>Revision Hub</b></h1>
+    <div class="sub">BTEC National Creative Digital Media Production · Media Representations · external exam</div>
+   </div>
+   <div class="prog"><div class="pnum" id="pnum">0/13</div><div class="plab">spec areas marked as revised on this device</div><button class="fsb" id="fsb" hidden>Full screen</button></div>
+  </div>
+  <nav id="nav" aria-label="Sections">
+   <button data-v="home">Spec map</button>
+   <button data-v="topics">Topic notes</button>
+   <button data-v="theory">Theorists</button>
+   <button data-v="terms">Key terms</button>
+   <button data-v="quiz">Quizzes</button>
+   <button data-v="match">Match-ups</button>
+   <button data-v="papers">Past papers</button>
+   <button data-v="bank">Question bank</button>
+   <button data-v="exam">Practice</button>
+   <button data-v="admin">Exam admin</button>
+  </nav>
+ </div>
+</header>
+
+<main class="pad"><div class="wrap">
+
+<section id="v-home" hidden>
+ <h2>Everything you need for the exam</h2>
+ <p class="lead">The specification is split into four areas, A to D. Tap any tile to open its notes. Once you've revised a topic and passed its quick check, mark it as revised and it turns gold here.</p>
+ <div class="map" id="map"></div>
+ <div class="facts">
+  <div class="fact"><b>2 hours</b><span>onscreen exam</span></div>
+  <div class="fact"><b>80 marks</b><span>short and long answers</span></div>
+  <div class="fact"><b>12 questions</b><span>worth 2, 4, 10 or 20 marks</span></div>
+  <div class="fact"><b>3 products</b><span>unseen clips or print, viewed on screen</span></div>
+  <div class="fact"><b id="cdn">–</b><span id="cdl">days to go (Mon 24 May 2027, provisional)</span></div>
+ </div>
+ <div class="grid g2">
+  <div class="card">
+   <h3>What the examiner rewards</h3>
+   <div class="scroll"><table>
+    <tr><th>AO</th><th>What it means</th><th>Marks per question</th></tr>
+    <tr><td><b>AO1</b></td><td>Knowledge of terminology, semiotics, theories, concepts and messages</td><td>1–4</td></tr>
+    <tr><td><b>AO2</b></td><td>Apply concepts, semiotics, theories and techniques to representations</td><td>1–6</td></tr>
+    <tr><td><b>AO3</b></td><td>Analyse texts to deconstruct representations and judge their impact</td><td>3–6</td></tr>
+    <tr><td><b>AO4</b></td><td>Connect polysemic messages to values and effects on wider society</td><td>2–4</td></tr>
+   </table></div>
+  </div>
+  <div class="card">
+   <h3>Command words</h3>
+   <div class="scroll"><table id="cmdtable"></table></div>
+  </div>
+ </div>
+ <div class="card sect">
+  <h3>Pass vs Distinction</h3>
+  <div class="grid g2">
+   <div><span class="chip">Pass</span><p style="margin-top:8px">Relevant references to techniques, theories and concepts. Appropriate arguments supported by references to the text. Some judgements. Appropriate terminology, with some slips.</p></div>
+   <div><span class="chip">Distinction</span><p style="margin-top:8px"><b>Detailed textual reference</b> and <b>sophisticated analysis of the effects and consequences</b> of representations. Balanced arguments and justified opinions leading to valid judgements. Accurate terminology <b>throughout</b>.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="v-topics" hidden>
+ <div class="split">
+  <div class="side" id="tside"></div>
+  <div class="note" id="tbody"></div>
+ </div>
+</section>
+
+<section id="v-theory" hidden>
+ <h2>Theorists and models</h2>
+ <p class="lead">Name the theorist, say what they argue, then apply it to the text in front of you. Each card ends with a sentence you can adapt in the exam.</p>
+ <div class="grid g2" id="theory"></div>
+</section>
+
+<section id="v-terms" hidden>
+ <h2>Key terms</h2>
+ <p class="lead">Tap a card to flip it. Say the definition out loud before you check.</p>
+ <div class="tools">
+  <input type="search" id="tq" placeholder="Search terms" aria-label="Search terms">
+  <select id="tf" aria-label="Filter by area"><option value="">All areas</option><option value="A">A · Media messages</option><option value="B">B · Understanding messages</option><option value="C">C · Stylistic codes</option><option value="D">D · Effects</option></select>
+  <button class="btn alt" id="tshuf">Shuffle</button>
+ </div>
+ <p class="mono" id="tcount"></p>
+ <div class="grid g3" id="terms"></div>
+</section>
+
+<section id="v-quiz" hidden>
+ <h2>Quizzes</h2>
+ <p class="lead">Ten questions at a time, drawn at random. When you finish, copy your result into a private comment on Google Classroom.</p>
+ <div class="row" id="qpick" style="margin-bottom:20px"></div>
+ <div class="qbox" id="qbox"></div>
+</section>
+
+<section id="v-match" hidden>
+ <h2>Match-ups</h2>
+ <p class="lead">Tap a term, then tap its meaning. Clear the board to win.</p>
+ <div class="row" id="mpick" style="margin-bottom:18px"></div>
+ <div id="mbox"></div>
+</section>
+
+<section id="v-bank" hidden>
+ <h2>Question bank</h2>
+ <p class="lead">Every past question, grouped by question number: all the Q1s, then all the Q2s, and so on. Use it to spot what each question number tends to ask, then practise.</p>
+ <div class="tools">
+  <select id="bq" aria-label="Question number"><option value="">All questions</option></select>
+  <label class="row" style="gap:6px"><input type="checkbox" id="bold" checked> Include older papers</label>
+  <input type="search" id="bs" placeholder="Search questions" aria-label="Search the question bank">
+ </div>
+ <p class="mono" id="bcount"></p>
+ <div id="bank"></div>
+</section>
+
+<section id="v-exam" hidden>
+ <h2>Exam practice</h2>
+ <p class="lead">In the real exam you answer about unseen clips and products. Practise the question types here on texts from your lessons, then use the question spinner on any clip, advert or magazine you find.</p>
+ <div class="gen">
+  <div class="mono">Question spinner · use with any clip, advert, music video, game trailer or magazine cover</div>
+  <div class="q" id="genq">Press spin for a question.</div>
+  <div class="row"><button class="btn" id="spin">Spin a question</button><span class="mono" id="genm"></span></div>
+ </div>
+ <div class="grid g2" style="margin-bottom:22px">
+  <div class="card"><h3>How the paper works</h3><div class="scroll"><table>
+   <tr><th>Questions</th><th>Marks</th><th>What to write</th><th>Time</th></tr>
+   <tr><td><b>Q1, Q3, Q6</b></td><td>2</td><td>One technique at a <b>specific moment</b> in the product (1) + the meaning it creates (1). A sentence or two.</td><td>2–3 min</td></tr>
+   <tr><td><b>Q2, Q4, Q5</b></td><td>4</td><td>Two separate examples, each identified and explained. Use the two boxes.</td><td>5 min</td></tr>
+   <tr><td><b>Q7</b></td><td>10</td><td>Analyse representations in one of the products, with lots of precise examples and media terms.</td><td>13 min</td></tr>
+   <tr><td><b>Q8, Q10, Q11</b></td><td>10</td><td>Analyse or discuss a topic or theory using the products and/or texts you've studied. Name specific texts.</td><td>13 min</td></tr>
+   <tr><td><b>Q9</b></td><td>2</td><td>Define a key term (1) + one example from a named media text (1).</td><td>2 min</td></tr>
+   <tr><td><b>Q12</b></td><td>20</td><td>Evaluate: both sides, theory, detailed examples from specific texts, effects on audiences, a clear conclusion.</td><td>30 min</td></tr>
+  </table></div><p class="mono" style="margin:10px 0 0">Leave about 10 minutes at the start to watch all three products.</p></div>
+  <div class="card"><h3>Long answer frame</h3>
+   <p><b>1. Define representation.</b> “Representation is the way the media re-presents the world through media language. Producers encode dominant ideologies about the group or place, which audiences decode, ideally with the preferred reading.”</p>
+   <p><b>2. Name the usual representation</b> or stereotype of the group (e.g. youth as anti-social).</p>
+   <p><b>3. Case studies</b> with detailed examples: technique → meaning. Say whether each one reinforces or subverts the stereotype.</p>
+   <p style="margin:0"><b>4. Judgement:</b> answer the question, with effects on audiences and society.</p>
+  </div>
+ </div>
+ <div class="tools">
+  <select id="ef" aria-label="Filter by marks"><option value="">All practice questions</option><option value="s">Short (2–4 marks)</option><option value="l">Extended (10–20 marks)</option><option value="r">From the 2017 mark scheme</option></select>
+ </div>
+ <p class="mono">These use texts from your lessons. For the real thing, go to <a href="#papers">Past papers</a>.</p>
+ <div id="exam"></div>
+</section>
+
+<section id="v-papers" hidden>
+ <h2>Past papers</h2>
+ <p class="lead">Every question from the last five papers with Pearson's mark scheme, what the examiner said, and real learner answers with the marks they got. Each question links to its product in Google Drive, so you can watch it side by side with this page.</p>
+ <h3>What comes up where</h3>
+ <p class="mono" style="color:var(--soft)">The paper follows the same shape every time. Tap a cell to open that question.</p>
+ <div class="scroll" style="margin-bottom:26px"><table class="pat" id="pat"></table></div>
+ <div class="grid g3" id="series" style="margin-bottom:26px"></div>
+ <div id="sit" hidden></div>
+ <div id="pfilters">
+  <h3>Find questions</h3>
+  <div class="tools">
+   <select id="fs" aria-label="Series"><option value="">All papers</option></select>
+   <select id="ft" aria-label="Question type"><option value="">All question types</option></select>
+   <select id="fg" aria-label="Topic"><option value="">All topics</option></select>
+   <input type="search" id="fq" placeholder="Search question text" aria-label="Search questions">
+   <button class="btn alt" id="fclear">Clear</button>
+  </div>
+  <p class="mono" id="pcount"></p>
+  <div id="plist"></div>
+ </div>
+ <div class="card sect" id="eradvice"></div>
+</section>
+
+<section id="v-admin" hidden>
+ <h2>Exam admin</h2>
+ <p class="lead">What happens before, during and after the Unit 1 exam, with the key dates for the summer 2027 series.</p>
+ <div class="row" id="aud" style="margin-bottom:18px"><button class="btn gold" data-a="s">For students</button><button class="btn alt" data-a="t">For teachers</button></div>
+ <div class="grid g2">
+  <div>
+   <div class="card" style="margin-bottom:14px"><div class="big" id="cd2">–</div><p style="margin:6px 0 0" id="cd2l">days until the Unit 1 exam</p></div>
+   <div class="card"><h3 id="tlh">Key dates</h3><div id="tl"></div></div>
+  </div>
+  <div id="guide"></div>
+ </div>
+ <p class="mono" style="margin-top:18px;color:var(--soft)">Exam date: Monday 24 May 2027, 9am, from a provisional summer 2027 timetable. Check the final Pearson timetable. The 22 and 27 May dates are worked out from the admin guide's rules (booklet 48 hours before the window; upload within 2 working days after it).</p>
+</section>
+
+</div></main>
+<div class="fab"><button id="fabBack" hidden aria-label="Back to where you were">← Back</button><button id="fabTop" hidden aria-label="Back to top">↑ Top</button></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let store={done:[],best:{}};
+try{store=Object.assign(store,JSON.parse(localStorage.getItem("btecU1")||"{}"))}catch(e){}
+const save=()=>{try{localStorage.setItem("btecU1",JSON.stringify(store))}catch(e){}};
+const toast=m=>{const t=document.createElement("div");t.className="toast";t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),1800)};
+const copy=(txt)=>{const fb=()=>{const a=document.createElement("textarea");a.value=txt;document.body.appendChild(a);a.select();try{document.execCommand("copy");toast("Copied")}catch(e){toast("Select the text and copy it")}a.remove()};try{navigator.clipboard.writeText(txt).then(()=>toast("Copied — paste into Google Classroom"),fb)}catch(e){fb()}};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+const backStack=[];
+const updFab=()=>{const b=document.getElementById("fabBack");if(b)b.hidden=!backStack.length;const t=document.getElementById("fabTop");if(t)t.hidden=window.scrollY<500};
+function remember(){backStack.push({h:location.hash||"#home",y:window.scrollY});if(backStack.length>20)backStack.shift();updFab()}
+window.addEventListener("scroll",updFab,{passive:true});
+document.getElementById("fabTop").onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
+document.getElementById("fabBack").onclick=()=>{const st=backStack.pop();if(!st)return;if((location.hash||"#home")!==st.h)location.hash=st.h.slice(1);setTimeout(()=>{window.scrollTo(0,st.y);updFab()},80)};
+const AREAS={A:"Media messages",B:"Understanding media messages",C:"Stylistic codes",D:"Effects of media messages"};
+
+const CMDS=[["Identify","Pick out information from the clip or product."],["Explain","Make a point and justify it: technique + the meaning it creates."],["Analyse","Break it into parts and show how each builds the representation, in detail."],["Compare","Similarities and differences between techniques, representations or outcomes."],["Evaluate","Strengths, weaknesses and other readings, then a supported conclusion."],["To what extent","Give reasons and evidence on both sides, then say how far you agree."]];
+
+const TOPICS=[
+{id:"A1",title:"Representations in context",sum:"How products construct representations of gender, ethnicity, age, social groups and places, and how representations compare across film and TV, advertising, games, music videos and magazines.",
+pts:["<b>Products you could get:</b> film and TV clips, adverts, games, music videos, magazines (and websites).","<b>Groups you could be asked about:</b> gender, ethnicity, age, social groups, places.","Every answer should ask: <b>who</b> is represented, <b>how</b>, <b>by whom</b>, <b>why</b> that way, and is it <b>fair and accurate</b>?","Look at both sides: is the representation <b>stereotypical</b> (reinforcing) or does it <b>subvert</b> (challenge) expectations?"],
+cases:[["Men","Traditional masculinity is macho, aggressive and powerful (James Bond): physique, sexual attractiveness, independence. The ‘new man’ is sensitive, caring and takes pride in his looks. Mark Simpson coined ‘metrosexual’ (1994) and later ‘spornosexual’ for gym-built, image-conscious men. Men’s Health relaunched in 2014 promising covers that make men feel less self-conscious."],
+["Women","A patriarchal society shapes how women are shown: objectified bodies used to sell products (the Kazam phone advert), airbrushed and unattainable (Beyoncé ‘Heat’ perfume advert, Katy Perry on Cosmopolitan). Lara Croft is strong and independent yet still sexualised: an ambiguous text. Lisbeth Salander in The Girl with the Dragon Tattoo subverts the stereotype: motorbike, body language, she sets the agenda with two men. The Bechdel Test asks whether two named women talk about something other than a man."],
+["Ethnicity","Hollywood’s repeated portrayal of Arabs as villains; Indians on TV; My Big Fat Gypsy Wedding: Gypsy and Traveller communities (over 300,000 in Britain) get disproportionate and mostly negative coverage, and Irish Travellers (around 10% of the community) are shown as if they were the whole group. Ms Marvel (Kamala Khan, a Muslim teenager) challenges the white superhero norm."],
+["Youth","Research for Women in Journalism found more than half of stories about teenage boys were about crime, with ‘yobs’ the most common word (591 times). ‘Hoodies’ became visual shorthand for urban menace. The ‘chav’ stereotype demonises young working-class people. The Misfits trailer reinforces youth as anti-social and sex-obsessed; Young Apprentice offers a positive counter-example."],
+["Old age","Often feeble, vulnerable, technophobic, isolated or comic, partly because the industry is dominated by young people. Older men can have authority (David Attenborough) while older women tend to disappear from screen. Harry Brown and Gran Torino challenge the stereotype with older men as active, dangerous protagonists."],
+["Social groups and places","Benefits Street and reality TV select and edit people to fit a story. Subcultures (goths, punks, grunge) are shown through costume, music and iconography in music videos. National identity is built by repetition: the Foster’s ‘Garden Party’ adverts play on stereotypes of British and Australian people and culture."]],
+tip:"Always name the product and the exact moment, costume, shot or line. “Women are objectified” earns little; “the camera tilts slowly up her body in the opening shot” earns marks.",
+chk:[["Who coined ‘metrosexual’?","Mark Simpson, 1994."],["What does the Bechdel Test check?","At least two named women who talk to each other about something other than a man."],["Give one text that subverts a stereotype of women.","Lisbeth Salander in The Girl with the Dragon Tattoo, or Ms Marvel."]]},
+
+{id:"A2",title:"Theories of representation: Hall, Dyer, Mulvey",sum:"The three named theorists in the spec. Hall: representation as re-presentation. Dyer: stereotyping. Mulvey: the gaze and audience positioning.",
+pts:["<b>Hall – re-presenting.</b> Media products re-present reality from the producer’s point of view. ‘Truth’ is constructed through cultural and technical codes. Audiences can accept or challenge the representation.","Hall’s <b>constructionist approach</b>: meaning is built from the thing itself, the opinions of the people representing it and the reaction of the individual audience member.","<b>Dyer – stereotyping.</b> Stereotypes reduce people to a few recognisable traits (homogeny), act as a shortcut to meaning, and create categories and hierarchies. They can be positive or negative, and they can be challenged and evolve.","<b>Mulvey – the gaze.</b> Representations are constructed to be seen from a vantage point. Classic film positions the viewer as a heterosexual man; women become objects to be looked at. Key terms: <b>voyeurism</b>, <b>scopophilia</b>, <b>exhibitionism</b>. Audiences can be positioned to <b>identify</b> with or be <b>alienated</b> from a character."],
+cases:[["Razors (Hall)","Men’s razors are sold with silver, black and red and sports stars like David Beckham, connoting strength and machismo; women’s razors use pastels and curves. The tool is the same; the representation creates the gendered meaning."],
+["Riot photos and cropping (Hall)","Choosing which riot images to print, or cropping one image, can make the police look heroic or violent. Both versions are mediated to fit the paper’s news agenda."],
+["Thatcher front pages (Hall)","On the same day, one paper showed a warm, well-lit Thatcher with ‘the woman who saved Britain’; another a stern, unwelcoming image with ‘divided a nation’. Same event, two ideologies."],
+["Soaps and sitcoms (Dyer)","Soaps rely on stock characters: the gossip, the hardman, the troubled teen, the nagging wife. Brooklyn Nine-Nine sets up stereotypes and flips them: Terry is a huge, muscular Black man who is gentle, sensitive and a devoted dad."],
+["Quality Street, 1956 (Mulvey)","The women are dressed in the colours of the sweet wrappers, so they are equated with the product: objects to be consumed. A patriarchal narrative from its era."]],
+tip:"Don’t just name a theorist. Use them: “This reflects Dyer’s idea that stereotypes are a shortcut to meaning, because…”",
+chk:[["What does Hall mean by ‘re-presentation’?","Media present a version of reality from the producer’s point of view; it is constructed, not a mirror."],["Name the three looks in Mulvey’s theory.","The look of the camera, the intra-diegetic gaze (character at character), the spectator’s gaze."],["What is homogeny in Dyer’s terms?","Oversimplifying a whole group as if they all share the same few traits."]]},
+
+{id:"B1",title:"Constructing messages",sum:"Producers construct messages and values through selection, construction and anchorage, presence and absence, and encoding.",
+pts:["<b>Selection:</b> choosing what goes in (which people, shots, quotes, images).","<b>Construction:</b> how it is put together: framing, lighting, editing, layout.","<b>Anchorage:</b> fixing the meaning of an image, usually with a caption, headline or voice-over.","<b>Presence and absence:</b> what is shown matters, and so does what is left out. Ask who is missing.","<b>Encoding:</b> producers encode messages and values into a text for audiences to decode.","<b>Polysemy:</b> a sign or image without anchorage can have many meanings."],
+cases:[["Photograph task","When you set up a portrait of a partner, every choice of prop, setting, angle and lighting encoded a personality. Comparing your intention with the group’s reading shows how meaning is constructed and how decoding can differ."],
+["Syrian boy images","A viral photo of a boy sleeping between his parents’ graves was part of an art project. Another of a boy apparently alone at a refugee camp left out his family, who were just out of shot. Absence changed the meaning."],
+["‘The picture that fooled the world’ (Bosnia, 1992)","Debate over whether the barbed wire surrounded the prisoners or the camera crew. Framing and selection shaped a global response to the war."],
+["Uncle Sam poster","Denotation: an old man in US colours, serious face, pointing at you. Connotation: he stands for the USA, the message is urgent and aimed at you personally. The words ‘I want you’ anchor it."]],
+tip:"Presence and absence is an easy way to reach AO4: say who is absent and what that tells the audience about who matters in society.",
+chk:[["What is anchorage?","Text (caption, headline, voice-over) that fixes the preferred meaning of an image."],["Why does absence matter?","Leaving people or context out changes the meaning and can make a group invisible."],["What is encoding?","Producers building messages and values into a text."]]},
+
+{id:"B2",title:"Audience decoding",sum:"How audiences read texts: preferred, negotiated, oppositional and aberrant readings; open and closed texts; intertextuality; passive and active models.",
+pts:["<b>Preferred</b> (dominant): the reading the producer intends. <b>Negotiated</b>: accept parts, adapt others to your own values. <b>Oppositional</b>: reject the message. <b>Aberrant</b>: a reading the producer never intended (Umberto Eco’s term, usually taught with Hall).","<b>Open texts</b> allow many interpretations; <b>closed texts</b> lead to one. Many modern adverts are deliberately open.","<b>Intertextuality</b>: a text referring to another. It rewards audiences who spot it (pleasure of recognition) and depends on prior knowledge.","<b>Hypodermic needle</b>: a passive audience injected with messages. Still quoted in moral panics, but simplistic.","<b>Two-step flow</b>: opinion leaders interpret media and pass it on to a more passive majority.","<b>Uses and gratifications</b> (Blumler and Katz, 1974): active audiences use media for entertainment/diversion, information/surveillance, social relationships and personal identity.","Why readings differ – <b>GRACCESS</b>: Gender, Religion, Age, Cultural experience, Cultural competence, Ethnicity, Sexuality, Situated culture."],
+cases:[["Big Mac advert","Preferred: delicious and filling. Negotiated: unhealthy but fine now and then. Oppositional: the real burger looks nothing like this; advertising misleads."],
+["Music videos","Madonna’s Material Girl recreates Marilyn Monroe in Gentlemen Prefer Blondes. Blink-182’s All the Small Things parodies boy bands. If you don’t recognise the reference you get a different, poorer reading."],
+["TV news","Fiske’s ‘transparency fallacy’: news presents itself as a neutral window on the world but is constructed by gatekeepers. Social media lets audiences check stories and be more active."],
+["Games","Cultural competence: experienced gamers read a game differently from newcomers. Situated culture: playing alone at night is a different experience to playing with friends."]],
+tip:"For long answers, give the preferred reading and then at least one alternative. That’s what ‘polysemic’ and ‘balanced argument’ look like in practice.",
+chk:[["What is a negotiated reading?","Accepting the preferred reading in part but adapting it to your own values."],["Name the four uses in uses and gratifications.","Entertainment/diversion, information/surveillance, social relationships, personal identity."],["What does the S in GRACCESS stand for (two answers)?","Sexuality and Situated culture."]]},
+
+{id:"B3",title:"Semiotics: media language",sum:"Semiotics is the study of signs. Audiences ‘read’ signs to find meaning.",
+pts:["<b>Saussure:</b> a sign = <b>signifier</b> (what you see or hear) + <b>signified</b> (the concept it stands for).","<b>Peirce:</b> three kinds of sign. <b>Icon</b> looks like what it represents (a photo). <b>Index</b> has a direct link (smoke means fire). <b>Symbol</b> has an agreed, learned meaning (a red rose for love).","<b>Denotation:</b> what is literally shown. <b>Connotation:</b> what it suggests or means.","<b>Signification:</b> signs working together in a system to make meaning once they are placed in a product.","The media triangle: the <b>text</b> is made of signs, the <b>institution</b> chooses them, the <b>audience</b> decodes them.","Signs are <b>polysemic</b>. The more signs that agree, the more the meaning is anchored."],
+cases:[["The red rose","Could signify love, the Labour Party or England Rugby. The context anchors it."],
+["The swastika","An ancient symbol of good fortune in Hinduism and Buddhism, now read in the West as Nazi. The meaning depends on who is reading."],
+["Website colour","Analysing a site’s colours: shared cultural meanings like red for danger or passion, green for nature or ‘go’."]],
+tip:"Use the pattern denotation → connotation → representation: “The low-key lighting (denotation) connotes danger, which represents the youth as a threat.”",
+chk:[["Signifier or signified: the meaning?","Signified."],["Icon, index or symbol: a footprint?","Index – direct physical link to the person."],["What is connotation?","The associated meaning a sign suggests beyond what is literally shown."]]},
+
+{id:"B4",title:"Genre and narrative",sum:"Products use established codes and conventions. Audiences expect them; producers can play with them.",
+pts:["<b>Codes</b> are the building blocks: technical (camera), audio (music, dialogue), visual (costume). <b>Conventions</b> are the expected ways of using them in a genre.","Genre is recognised through its repertoire: <b>narrative and plot situations, setting, iconography, props and costume, stock characters, stars, technical and audio codes</b>.","<b>Audience expectations:</b> we expect Friends not to end in murder. Breaking expectations can shock, amuse or frustrate.","<b>Subgenre</b>: a subdivision (slasher, found footage, psychological horror). <b>Hybrid</b>: two genres combined (horror-comedy). <b>Subversion</b>: deliberately going against a convention.","<b>Todorov:</b> equilibrium → disruption → recognition → attempt to repair → new equilibrium.","Narrative structures: linear, non-linear, circular, interactive (games), open (soaps), closed, single-strand, multi-strand."],
+cases:[["Horror","Low-key lighting, isolated houses, jump scares, canted angles, POV shots. Stock characters: the Final Girl (Sidney in Scream), the antagonist who never really dies. Found footage uses handheld camera for realism."],
+["Documentary","Authoritative voice-over, ‘real’ footage, archive material, talking-head experts, re-enactments, natural sound and lighting. These conventions persuade us that what we see is true, even though it is edited."],
+["Sitcom","Self-contained episodes, recognisable everyday situations, limited sets and cast, stereotyped characters, catchphrases, theme tune, laughter track, circular narrative."],
+["Music videos","Three types: performance, narrative and conceptual, often mixed. Goodwin: genre features, links between lyrics/music and visuals, close-ups demanded by the label, artist motifs, looking and voyeurism, intertextuality."]],
+tip:"In 2-mark convention questions, give conventions, not techniques you saw. ‘Canned laughter’ was rejected as a sitcom convention in one mark scheme, while ‘catchphrase’ or ‘limited set’ was accepted.",
+chk:[["Put Todorov’s stages in order.","Equilibrium, disruption, recognition, attempt to repair, new equilibrium."],["What is a hybrid genre?","A mix of two or more genres, e.g. horror-comedy."],["Which narrative structure do soaps use?","Open – never fully resolved; also multi-strand."]]},
+
+{id:"C1",title:"Camerawork and photography",sum:"Framing, angle, height, level, movement, composition, colour and visual effects all create meaning.",
+pts:["<b>Framing:</b> ECU, CU, MCU, MS, MLS, LS. Closer = emotion and identification; wider = context, isolation or power of the setting.","<b>Establishing shot</b> (or lack of one) locates the audience or deliberately disorientates them.","<b>Other shots:</b> overhead, POV, associated POV, two-shot, over-the-shoulder.","<b>Angle:</b> high angle makes a subject small or vulnerable; low angle makes them powerful.","<b>Level:</b> straight or canted (tilted) for unease and disorder.","<b>Movement:</b> static, pan, whip pan, tilt, track, dolly, crane, handheld/Steadicam, zoom, aerial.","<b>Composition:</b> aspect ratio, rule of thirds, deep or shallow focus, focus pulls.","<b>Colour:</b> warm, cold, black and white, monochrome or multi-coloured palettes, exposure and filters. <b>Effects:</b> green screen, CGI."],
+cases:[["Handheld","Found-footage horror and documentaries use handheld camera to suggest realism and immediacy."],
+["Low angle","Used to make a hero, villain or authority figure dominate the frame and the viewer."],
+["Focus pull","Shifts attention from one character to another, often revealing a reaction or threat."]],
+tip:"Every camera point needs the effect: shot → what it shows → what it makes us feel or think about the person.",
+chk:[["What does a canted angle usually connote?","Unease, danger, disorder or a disturbed mind."],["Pan or tilt: the camera moving up and down on its axis?","Tilt."],["What is shallow focus?","Only one plane is sharp; the rest is blurred, isolating the subject."]]},
+
+{id:"C2",title:"Lighting",sum:"Lighting creates mood, reveals character and guides where we look.",
+pts:["<b>Three-point lighting:</b> key (main light, strongest contrast), fill (softens shadows), back (separates subject from background).","<b>Direction:</b> overhead/top, under (spooky, sinister), side (half in shadow – conflict or hidden nature).","<b>Colour:</b> warm, cold or natural.","<b>Quality:</b> hard (sharp shadows) or soft; <b>high key</b> (bright, few shadows – sitcoms, musicals) or <b>low key</b> (dark, high contrast – noir, horror, drama).","<b>Chiaroscuro:</b> strong contrast of light and dark, first used in film to light faces half in shadow."],
+cases:[["High key vs low key","Friends and High School Musical use high key for a light, safe world. Sin City and Gran Torino use low key for menace and moral darkness."],
+["Top lighting","Often used on female stars to highlight cheekbones and glamour (Marlene Dietrich in Shanghai Express)."]],
+tip:"Link lighting to character: “The side lighting leaves half his face in shadow, suggesting he has something to hide.”",
+chk:[["Which light separates a subject from the background?","Back light."],["What genre conventionally uses high key lighting?","Sitcoms, musicals, many adverts."],["What does under-lighting connote?","Something sinister, eerie or threatening."]]},
+
+{id:"C3",title:"Editing",sum:"How shots are ordered and joined shapes time, pace and meaning.",
+pts:["<b>Continuity editing</b> hides the cuts so the story flows; <b>non-continuity</b> draws attention to them.","<b>Techniques:</b> 180-degree rule, cutaways, shot/reverse shot, eyeline match, match on action, cross-cutting, flashback/flash-forward, intercutting, parallel editing, elliptical editing, montage.","<b>Transitions:</b> continuity cut, jump cut, fade in/out (to black or white), wipe, dissolve.","<b>Effects:</b> slow motion, fast motion, freeze frame.","<b>Pace:</b> fast cutting for action, excitement or chaos; slow editing and long takes for tension or reflection."],
+cases:[["Reality TV","Editing can make people look foolish: on Britain’s Got Talent, Susan Boyle’s audition intercut audience laughter and Simon Cowell’s disgusted look to set up a ‘joke’ before her singing changed it."],
+["Cross-cutting","Cutting between two events happening at once builds suspense and links characters."]],
+tip:"Name the technique, then say what it does to time, pace or our understanding of the character.",
+chk:[["What does the 180-degree rule do?","Keeps characters on consistent sides of the frame so the viewer is not disorientated."],["What is elliptical editing?","Cutting out parts of the action to compress time."],["What is a montage?","A series of short shots edited together to compress time or build an idea."]]},
+
+{id:"C4",title:"Sound",sum:"Sound tells us about character, genre, place and mood.",
+pts:["<b>Diegetic</b>: sound inside the story world (dialogue, a radio in the room). <b>Non-diegetic</b>: added outside it (score, voice-over).","<b>Ambient</b> sound builds a sense of place. <b>Synchronous</b> matches the image; <b>asynchronous</b> doesn’t.","<b>Music:</b> soundtrack, score (composed for the production), incidental music, theme tune, motifs, stings (short bursts).","<b>Sound effects:</b> Foley (recreated sounds like footsteps), background effects.","<b>Dialogue:</b> voice-over, mode of address, direct address, accent, tone, rhythm, overlapping dialogue.","<b>Transitions:</b> fade in/out, sound bridge (sound continues across a cut), editing on the beat or on the cut.","<b>Effects:</b> reverb, delay, distortion, echo."],
+cases:[["My Big Fat Gypsy Wedding","Old-fashioned romantic music as horses ride through a stream suggests a noble, old-world lifestyle, while other choices invite the audience to laugh at the people shown."],
+["Voice-over","Morgan Freeman’s voice connotes trust and wisdom; a geeky voice-over in Spider-Man positions Peter as young and innocent."],
+["Sitcom (real mark scheme)","Canned laughter tells the audience when to laugh; the theme tune identifies the show; music between scenes signals a change of time or place."]],
+tip:"Music can evoke an era, show what characters feel, heighten suspense, guide the audience’s mood or signal genre. Pick one and link it to the representation.",
+chk:[["Is a voice-over diegetic?","Non-diegetic (unless a character is heard speaking within the scene)."],["What is a sound bridge?","Sound that carries over a cut, linking two scenes."],["What is Foley?","Everyday sounds recreated in post-production to match the action."]]},
+
+{id:"C5",title:"Design, mise-en-scène and mode of address",sum:"The carefully crafted look of print, screen and game products.",
+pts:["<b>Mise-en-scène</b> (‘what is in the scene’) – <b>PLACET</b>: Production design (sets, props, costume), Lighting, Actors (performance, make-up, casting), Colour, Era, Technique (soft focus, black and white).","<b>Images:</b> setting, props, costume, hair and make-up, colour, figure expression; sizing, manipulation (airbrushing) and juxtaposition.","<b>Design elements:</b> line, shape, direction, size, texture, colour, 2D, 3D. <b>Principles – BARCS:</b> balance, alignment, repetition, contrast, space.","<b>Page layout:</b> font, hierarchy of type, typography, white space. <b>Composition:</b> consistency (house style), visual hierarchy.","<b>Magazine covers:</b> masthead, main image, cover lines, tagline, caption, anchorage, house style.","<b>Games:</b> first person, third person, scrolling, aerial and context-sensitive perspectives; interface and interactive elements (HUD, menus).","<b>Mode of address:</b> formal or informal, direct (looks or speaks to us) or indirect; register and lexis."],
+cases:[["Pride and GQ covers","Pride (for Black British women) uses Naomie Harris; GQ uses Dwayne Johnson. Titles, cover lines, pose, costume and expression are chosen to appeal to each audience. Imagine swapping the stars to see how representation changes."],
+["Clothing as shortcut","A hooded teenager seems threatening; the same person with the hood down holding a book reads completely differently."],
+["Game perspectives","First person (Call of Duty) puts you behind the character’s eyes; third person shows the avatar; context-sensitive icons appear when you can interact with an object."]],
+tip:"For magazines and adverts, direct mode of address (eyes to camera) is a gift: say who is being addressed and what relationship it creates.",
+chk:[["What does PLACET stand for?","Production design, Lighting, Actors, Colour, Era, Technique."],["What is a masthead?","The title of the magazine, establishing its brand."],["What is a context-sensitive perspective?","An on-screen prompt or icon appears when the player can interact with something."]]},
+
+{id:"D1",title:"Effects of representation",sum:"Representations carry the producer’s values and can shape audience beliefs and behaviour.",
+pts:["<b>Copycat behaviour</b>, positive or negative: imitating what is publicised (copycat crimes; but also charity challenges or healthy habits).","<b>Education and information:</b> raising awareness, as charity adverts and documentaries do.","<b>Socialisation:</b> learning norms by watching others, including fictional characters (soap storylines about sexting or consent).","<b>Objectification:</b> treating people, usually women, as objects to look at.","<b>Stereotypes and archetypes:</b> an archetype is a universal ‘original’ character type (the hero, the mentor); a stereotype is a fixed, oversimplified view of a group.","<b>Desensitisation</b> (we get used to violence) and <b>disinhibition</b> (violent or misogynistic media may make such behaviour seem acceptable).","<b>Ideology:</b> representations can <b>reinforce a dominant ideology</b> (family, work ethic, consumerism, ‘good wins’) or promote a <b>counter-ideology</b> that challenges it.","Cultivation theory (Gerbner): repeated exposure over time shapes how we see the world."],
+cases:[["Hitman: Absolution trailer","Complaints said it glamorised violence against women, with nuns in fetish costumes. Square Enix argued they were professional assassins attacking him, it was self-defence, and the fantasy was age-rated. A good debate for ‘to what extent’."],
+["Stereotyping of Black youth","Repeated negative representation as aggressive or criminal can affect self-esteem and become a self-fulfilling prophecy."],
+["Disney to Sex and the City","Older Disney films reinforced women waiting for a man to rescue them. Sex and the City shows successful, independent women, yet still reinforces the ideology of marriage."],
+["Video games debate","Hypodermic claims (the Bulger case and Child’s Play 3, Bandura’s Bobo doll) versus uses and gratifications (escape, community, skills)."]],
+tip:"Effects questions are where Distinction answers are won. Name the effect, link it to a specific representation, then weigh it up: who might be affected, and is there evidence?",
+chk:[["What is the difference between a stereotype and an archetype?","An archetype is a universal character type; a stereotype is a fixed, oversimplified view of a real social group."],["Give three dominant ideologies.","Family values, work ethic, materialism/consumerism (also good beats evil)."],["What is desensitisation?","Becoming less sensitive to violence through repeated exposure."]]}
+];
+
+const THEORY=[
+["Stuart Hall","Representation and reception","Representation is ‘the way in which meaning is given to the things depicted’. Media re-present reality from a point of view; meaning is constructed by the text, the producer and the audience. Encoding/decoding: preferred, negotiated, oppositional readings.","Hall would argue this is a re-presentation constructed from the producer’s point of view, so…"],
+["Richard Dyer","Stereotyping","Stereotypes use a few recognisable traits as a shortcut to meaning. They categorise and rank people, oversimplify groups (homogeny), can be positive or negative, and can be challenged and change over time.","This works as a shortcut to meaning, as Dyer suggests, because the audience instantly recognises…"],
+["Laura Mulvey","The male gaze, 1975","The camera positions the viewer as a heterosexual male; women are objects to be looked at. Voyeurism (watching unseen), scopophilia (pleasure in looking), exhibitionism (displaying to be looked at). Three looks: camera, character, spectator.","The camera lingers on her body, positioning the audience to share the male gaze Mulvey describes…"],
+["Ferdinand de Saussure","Semiotics","A sign is a signifier (form) plus a signified (concept). Meaning comes from shared codes in a culture.","The signifier of the red dress signifies passion and danger…"],
+["C. S. Peirce","Icon, index, symbol","Icons resemble what they stand for; indexes have a direct link (smoke and fire); symbols have learned, agreed meanings.","The rose works as a symbol, so its meaning depends on cultural knowledge…"],
+["John Fiske","Transparency fallacy, 1987","TV news claims to be a neutral ‘window on the world’ but is a constructed representation, open to bias and gatekeeping.","Fiske would call this a transparency fallacy, because the report appears neutral yet…"],
+["Tzvetan Todorov","Narrative","Stories move from equilibrium to disruption, recognition, an attempt to repair and a new equilibrium.","The disruption is caused by… positioning the audience to see them as a threat to the equilibrium."],
+["Blumler and Katz","Uses and gratifications, 1974","Active audiences use media for diversion, information/surveillance, social relationships and personal identity.","An active audience might use this for personal identity, as Blumler and Katz suggest…"],
+["Hypodermic needle model","Effects, from the 1920s","Passive audiences absorb messages directly. Now seen as simplistic and elitist, but revived in moral panics about films and games.","Critics might claim a hypodermic effect here, but this ignores the active audience…"],
+["Two-step flow","Lazarsfeld and Katz","Opinion leaders interpret media messages and pass them on; most of the audience follows them.","Influencers act as opinion leaders, so the message reaches followers through a two-step flow…"],
+["Andrew Goodwin","Music video analysis, 1992","Genre characteristics; links between lyrics, music and visuals; close-ups demanded by the label; artist motifs; looking and voyeurism; intertextuality.","As Goodwin notes, the label demands close-ups of the star, which constructs her as…"],
+["George Gerbner","Cultivation theory","Heavy, repeated exposure to media gradually shapes audiences’ view of reality.","Repeated over years, Gerbner would argue this cultivates the belief that…"]
+];
+
+const TERMS=[
+["Representation","How the media re-present people, places, groups and ideas through media language.","A"],["Mediation","The process of filtering reality through choices made by producers.","A"],["Stereotype","A widely held, fixed and oversimplified image of a group.","A"],["Countertype","A representation that deliberately goes against a stereotype.","A"],["Homogeny","Treating a whole group as if they were all the same.","A"],["Hegemony","The dominance of one social group’s ideas so they seem like common sense.","A"],["Patriarchy","A society in which men hold most power and make key decisions.","A"],["Misogyny","Dislike of, contempt for or prejudice against women.","A"],["Hegemonic masculinity","The dominant ideal of manhood: tough, powerful, unemotional.","A"],["New man","A sensitive, caring, domestic image of masculinity.","A"],["Metrosexual","An urban man who takes great care over his appearance (Mark Simpson, 1994).","A"],["Spornosexual","A man whose gym-built body is his main ‘accessory’ (Simpson, 2014).","A"],["Male gaze","Mulvey: the camera positions the viewer as a heterosexual man looking at women as objects.","A"],["Female gaze","Representations constructed for a female viewer’s pleasure in looking.","A"],["Scopophilia","Pleasure in looking.","A"],["Voyeurism","Watching someone without them knowing.","A"],["Exhibitionism","Displaying oneself to be looked at.","A"],["Intra-diegetic gaze","One character looking at another within the story.","A"],["Spectator positioning","How a text places the audience to see things from a particular viewpoint.","A"],["Privileged spectator position","The audience knows more than the characters do.","A"],["Bechdel Test","Two named women who talk to each other about something other than a man.","A"],["News agenda","The set of values and priorities a news organisation uses to select and shape stories.","A"],["Gatekeeper","A person who decides which stories or images reach the audience.","A"],["Transparency fallacy","Fiske: the false belief that news is a neutral window on the world.","A"],["Subculture","A group within a larger culture with beliefs or interests at odds with it.","A"],["National identity","The representation of a country as a whole: culture, traditions, character.","A"],
+["Encoding","Producers building messages and values into a text.","B"],["Decoding","Audiences interpreting the messages in a text.","B"],["Selection","Choosing what to include in a media product.","B"],["Anchorage","Text that fixes the meaning of an image (caption, headline).","B"],["Presence and absence","What is included in, and left out of, a representation.","B"],["Polysemy","A sign or text that is open to many meanings.","B"],["Open text","A text that allows many interpretations.","B"],["Closed text","A text that leads the audience to one interpretation.","B"],["Preferred reading","The meaning the producer intends the audience to take.","B"],["Negotiated reading","Accepting part of the preferred reading but adapting it.","B"],["Oppositional reading","Rejecting the preferred reading.","B"],["Aberrant reading","A reading completely different from the producer’s intention (Eco).","B"],["Intertextuality","When one text refers to another.","B"],["Hypodermic needle","Model in which passive audiences are directly ‘injected’ with media messages.","B"],["Two-step flow","Opinion leaders interpret messages and pass them on to others.","B"],["Opinion leader","An influential person who shapes how others read media.","B"],["Uses and gratifications","Active audiences use media to meet needs: diversion, information, relationships, identity.","B"],["Active audience","An audience that questions, interprets and uses media for its own purposes.","B"],["Passive audience","An audience that accepts media messages without question.","B"],["Situated culture","Where and with whom you consume a text, which affects your reading.","B"],["Cultural competence","Shared knowledge that lets a group understand a text (e.g. gamers).","B"],["Cultural experience","Upbringing and experiences that shape a reading.","B"],["Semiotics","The study of signs and how they make meaning.","B"],["Signifier","The form of a sign: what you see or hear.","B"],["Signified","The concept a signifier stands for.","B"],["Denotation","The literal, surface meaning of a sign.","B"],["Connotation","The associated, deeper meaning of a sign.","B"],["Icon","Peirce: a sign that resembles its object.","B"],["Index","Peirce: a sign with a direct causal link to its object.","B"],["Symbol","Peirce: a sign with a learned, agreed meaning.","B"],["Genre","A group of products sharing codes and conventions.","B"],["Codes","Signs that make meaning: technical, audio, visual, written.","B"],["Conventions","The expected ways codes are used in a genre or medium.","B"],["Iconography","Objects, settings and images associated with a genre.","B"],["Subgenre","A subdivision of a genre, e.g. slasher horror.","B"],["Hybrid genre","A mix of two or more genres.","B"],["Subversion","Deliberately going against expected conventions.","B"],["Verisimilitude","The appearance of being real or believable.","B"],["Equilibrium","Todorov: the state of normality at the start and end of a narrative.","B"],["Non-linear narrative","Events told out of chronological order.","B"],["Circular narrative","The story ends where it began, with no lasting change.","B"],["Multi-strand narrative","Several interwoven storylines.","B"],["Star persona","An artist’s identity beyond the music, built across media.","B"],
+["Extreme close-up","Shows one detail, such as eyes, for intensity.","C"],["Close-up","Head and shoulders; shows emotion.","C"],["Medium shot","Waist up; shows body language and some setting.","C"],["Long shot","Whole figure in its surroundings.","C"],["Establishing shot","Shows where a scene takes place.","C"],["Point-of-view shot","Shows what a character sees.","C"],["Over-the-shoulder shot","Framed from behind one character looking at another.","C"],["Two-shot","Two characters in frame, establishing a relationship.","C"],["High angle","Looks down; subject seems small or vulnerable.","C"],["Low angle","Looks up; subject seems powerful.","C"],["Canted angle","Tilted frame suggesting unease or disorder.","C"],["Pan","Camera pivots horizontally.","C"],["Whip pan","A very fast pan that blurs, for energy or transition.","C"],["Tilt","Camera pivots vertically.","C"],["Tracking shot","Camera moves along with the subject.","C"],["Crane shot","Camera rises or falls on a crane; often opens or closes scenes.","C"],["Handheld","Unsteady camera suggesting realism or chaos.","C"],["Zoom","Lens change that makes the subject seem closer or further.","C"],["Rule of thirds","Placing key subjects on grid lines for a balanced, dynamic frame.","C"],["Shallow focus","Only one plane is sharp, isolating the subject.","C"],["Deep focus","Foreground and background both sharp.","C"],["Focus pull","Shifting focus from one subject to another in a shot.","C"],["Aspect ratio","The shape of the frame, e.g. 16:9 or widescreen 2.39:1.","C"],["Key light","The main light source.","C"],["Fill light","Softens shadows from the key light.","C"],["Back light","Separates the subject from the background.","C"],["High key lighting","Bright, even lighting with few shadows.","C"],["Low key lighting","Dark, high-contrast lighting with deep shadows.","C"],["Chiaroscuro","Strong contrast of light and dark.","C"],["Continuity editing","Editing that hides cuts so action flows logically.","C"],["180-degree rule","Keeping the camera on one side of the action so positions stay consistent.","C"],["Shot/reverse shot","Alternating shots of two characters, usually in conversation.","C"],["Eyeline match","Cut from a character looking to what they see.","C"],["Match on action","A cut in the middle of a movement to keep it flowing.","C"],["Cross-cutting","Cutting between events happening at the same time in different places.","C"],["Elliptical editing","Removing parts of the action to compress time.","C"],["Montage","A sequence of short shots compressing time or building an idea.","C"],["Jump cut","An abrupt cut that jumps forward in time.","C"],["Dissolve","One shot fades into the next.","C"],["Diegetic sound","Sound that exists in the story world.","C"],["Non-diegetic sound","Sound added outside the story world: score, voice-over.","C"],["Ambient sound","Background sound of a location.","C"],["Foley","Everyday sounds recreated in post-production.","C"],["Sound bridge","Sound that continues across a cut between scenes.","C"],["Score","Music composed specifically for the production.","C"],["Sting","A short burst of music marking a moment.","C"],["Motif","A recurring sound, image or theme associated with a character or artist.","C"],["Mode of address","How a text speaks to its audience: formal/informal, direct/indirect.","C"],["Direct address","Speaking or looking straight at the audience.","C"],["Register","The level and variety of language used.","C"],["Mise-en-scène","Everything placed in the frame: PLACET.","C"],["Figure expression","Facial expression and body language.","C"],["Masthead","The magazine’s title, usually at the top of the cover.","C"],["Cover lines","Text on the cover previewing articles inside.","C"],["Tagline","Short phrase capturing the brand, near the masthead.","C"],["Main image","The dominant picture on a cover.","C"],["House style","Consistent fonts, colours and layout across a publication.","C"],["Typography","The style and appearance of type.","C"],["White space","Empty space that gives a design clarity or luxury.","C"],["Visual hierarchy","Arranging elements so the eye reads the most important first.","C"],["First-person perspective","The player sees through the character’s eyes.","C"],["Third-person perspective","The player sees their avatar from behind or above.","C"],["Context-sensitive","An icon or control that appears when interaction is possible.","C"],
+["Copycat behaviour","Imitating behaviour seen in the media.","D"],["Socialisation","Learning society’s norms and values, including from media.","D"],["Objectification","Treating a person as an object to be looked at.","D"],["Archetype","A universal, original character type (hero, mentor).","D"],["Desensitisation","Becoming less sensitive to violence through repeated exposure.","D"],["Disinhibition","Media making harmful behaviour seem acceptable.","D"],["Ideology","A set of ideas, values and beliefs.","D"],["Dominant ideology","The values most accepted as ‘normal’ in a society.","D"],["Counter-ideology","Ideas that challenge the dominant ideology.","D"],["Cultivation theory","Gerbner: repeated exposure gradually shapes our view of reality.","D"],["Moral panic","Exaggerated public fear that a group or medium threatens society.","D"]
+];
+
+const QZ=[
+["A","Which theorist is most associated with stereotyping?",["Richard Dyer","Laura Mulvey","Tzvetan Todorov","John Fiske"],0],
+["A","Hall says the media ‘re-present’ reality. What does this mean?",["Media show reality from a point of view","Media repeat old stories","Media reflect reality exactly","Media only show fiction"],0],
+["A","Pleasure in looking is called…",["Scopophilia","Exhibitionism","Homogeny","Hegemony"],0],
+["A","In Mulvey’s theory, the gaze of one character at another is the…",["Intra-diegetic gaze","Spectator’s gaze","Look of the camera","Oppositional gaze"],0],
+["A","Treating a whole group as if they were all the same is…",["Homogeny","Hybridity","Anchorage","Verisimilitude"],0],
+["A","Which character from your lessons subverts the stereotype of the ‘angry Black man’?",["Terry in Brooklyn Nine-Nine","Lara Croft","Lisbeth Salander","Harry Brown"],0],
+["A","‘Metrosexual’ was coined by…",["Mark Simpson","Stuart Hall","Richard Dyer","Andrew Goodwin"],0],
+["A","Research on teenage boys in newspapers found the most common descriptive word was…",["Yobs","Thugs","Hoodies","Feral"],0],
+["A","Which film challenges stereotypes of old age with an active older protagonist?",["Harry Brown","Misfits","Brooklyn Nine-Nine","Benefits Street"],0],
+["A","Fiske’s ‘transparency fallacy’ is about…",["TV news seeming neutral but being constructed","Glass in film sets","Audiences seeing through adverts","Open texts"],0],
+["B","Text that fixes the meaning of an image is called…",["Anchorage","Polysemy","Intertextuality","Encoding"],0],
+["B","A reading that accepts parts of the message but adapts it is…",["Negotiated","Preferred","Oppositional","Aberrant"],0],
+["B","Someone finding Snape cool and desirable rather than cruel is an example of…",["Aberrant reading","Preferred reading","Closed text","Anchorage"],0],
+["B","Which model sees audiences as passive?",["Hypodermic needle","Uses and gratifications","Reception theory","Two-step flow (for opinion leaders)"],0],
+["B","Uses and gratifications was developed by…",["Blumler and Katz","Lazarsfeld and Katz","Saussure and Peirce","Hall and Dyer"],0],
+["B","Playing a game with friends rather than alone affects your reading. This is…",["Situated culture","Cultural competence","Homogeny","Signification"],0],
+["B","Madonna’s Material Girl recreating Marilyn Monroe is an example of…",["Intertextuality","Anchorage","Encoding","Subculture"],0],
+["B","In semiotics, the concept a sign stands for is the…",["Signified","Signifier","Index","Denotation"],0],
+["B","Smoke as a sign of fire is Peirce’s…",["Index","Icon","Symbol","Connotation"],0],
+["B","What a sign literally shows is its…",["Denotation","Connotation","Signified","Ideology"],0],
+["B","Horror-comedy is an example of a…",["Hybrid genre","Subgenre","Closed text","Stock character"],0],
+["B","Todorov’s second stage is…",["Disruption","Recognition","Repair","New equilibrium"],0],
+["B","Soap operas mostly use which narrative structure?",["Open and multi-strand","Closed and single-strand","Circular only","Interactive"],0],
+["B","Which is NOT one of the three types of music video?",["Documentary","Performance","Narrative","Conceptual"],0],
+["B","An open text…",["Allows many interpretations","Has a happy ending","Is only for adults","Has anchorage"],0],
+["C","A shot looking up at a character usually makes them seem…",["Powerful","Vulnerable","Lonely","Confused"],0],
+["C","A canted angle connotes…",["Unease or disorder","Calm","Romance","Authority"],0],
+["C","Which light separates the subject from the background?",["Back light","Key light","Fill light","Under light"],0],
+["C","Sitcoms conventionally use…",["High key lighting","Low key lighting","Chiaroscuro","Under lighting"],0],
+["C","Sound that carries over a cut into the next scene is a…",["Sound bridge","Sting","Foley effect","Motif"],0],
+["C","A voice-over is usually…",["Non-diegetic","Diegetic","Ambient","Synchronous"],0],
+["C","Footsteps recreated in a studio are…",["Foley","Score","Ambient sound","Dialogue"],0],
+["C","Cutting between two events happening at the same time is…",["Cross-cutting","A jump cut","A dissolve","Match on action"],0],
+["C","The C in PLACET stands for…",["Colour","Camera","Costume","Composition"],0],
+["C","BARCS lists design principles. The R stands for…",["Repetition","Rhythm","Rule of thirds","Register"],0],
+["C","The title of a magazine at the top of the cover is the…",["Masthead","Tagline","Cover line","Caption"],0],
+["C","Call of Duty mainly uses which perspective?",["First person","Third person","Scrolling","Aerial"],0],
+["C","A slang-filled, chatty teen magazine uses which mode of address?",["Informal","Formal","Indirect","Neutral"],0],
+["C","Which keeps characters on consistent sides of the frame?",["The 180-degree rule","Rule of thirds","Focus pull","Elliptical editing"],0],
+["C","Only one plane of the image is sharp. This is…",["Shallow focus","Deep focus","Exposure","Aspect ratio"],0],
+["D","Becoming used to violence through repeated exposure is…",["Desensitisation","Disinhibition","Socialisation","Cultivation"],0],
+["D","A soap storyline teaching teens about the law on sexting is an example of…",["Socialisation / education","Copycat behaviour","Objectification","Desensitisation"],0],
+["D","‘Hard work is good in itself’ is an example of…",["A dominant ideology","A counter-ideology","A subculture","An archetype"],0],
+["D","Gerbner argued repeated exposure shapes our view of reality. This is…",["Cultivation theory","Two-step flow","Reception theory","Uses and gratifications"],0],
+["D","Which game trailer drew complaints for glamorising violence against women?",["Hitman: Absolution","Super Mario","Wii Fit","Need for Speed"],0],
+["D","A universal character type like ‘the hero’ is an…",["Archetype","Stereotype","Icon","Index"],0],
+["D","Sex and the City challenges older ideologies but still reinforces…",["Marriage as the ideal","Work ethic","Good beating evil","Youth as violent"],0],
+["D","Bandura’s Bobo doll experiment is often used to support…",["Effects theories like the hypodermic model","Uses and gratifications","Semiotics","Genre theory"],0]
+];
+
+const MATCH={
+"Magazine covers":[["Tagline","Short phrase capturing the essence of the magazine, usually below the masthead"],["Caption","Words that accompany an image and explain its meaning"],["House style","Consistent use of fonts, layout and colours throughout the magazine"],["Layout","The design of a page: how text, images and graphics are composed"],["Main image","The key visual that dominates the cover, often a model or celebrity"],["Anchorage","Where written text pins down the meaning of an image"],["Typography","The visual appearance of text: font style, size, spacing"],["Masthead","The title of the magazine at the top of the cover, establishing brand identity"],["Cover lines","Text on the cover giving readers an insight into the articles inside"]],
+"Todorov":[["Equilibrium","Everything is calm: Gotham is peaceful"],["Disruption","The antagonist upsets the peace: the Joker declares war"],["Recognition","The protagonist realises something is wrong"],["Attempt to repair","The protagonist fights to put things right"],["New equilibrium","Peace returns, but something has changed"]],
+"Audience readings":[["Preferred","The meaning the producer intends"],["Negotiated","Accept parts of the message, adapt the rest"],["Oppositional","Reject the message entirely"],["Aberrant","A reading the producer never intended at all"]],
+"Uses and gratifications":[["Entertainment / diversion","Escape from routine and an emotional release"],["Information / surveillance","Learning about the world"],["Social relationships","Something to share, or a substitute for company"],["Personal identity","Reflects your own values, ideals and hopes"]],
+"Lighting":[["Key light","The main source of illumination"],["Fill light","Softens the shadows from the main light"],["Back light","Picks the subject out from the background"],["High key","Bright and even, few shadows"],["Low key","Dark with strong shadows and contrast"],["Under lighting","From below: eerie or sinister"]],
+"Camera movement":[["Pan","Pivots left or right"],["Tilt","Pivots up or down"],["Track","Moves alongside the subject on rails or wheels"],["Crane","Rises or falls high above the action"],["Steadicam","Smooth handheld movement on a stabilising rig"],["Zoom","The lens changes; the camera itself does not move"]],
+"Game perspectives":[["First person","You see through the character’s eyes"],["Third person","You see your avatar from behind"],["Scrolling","The view moves across a 2D world as you progress"],["Aerial","A bird’s-eye view from above"],["Context sensitive","An icon appears when you can interact"]],
+"Effects":[["Copycat","Imitating something publicised in the media"],["Socialisation","Learning norms by observing characters"],["Objectification","Treating a person as an object to look at"],["Desensitisation","Getting used to violence through exposure"],["Disinhibition","Media makes harmful behaviour seem acceptable"],["Education","Media raises awareness and informs"]]
+};
+
+// exam: [type, marks, area, question, context, markscheme points, model answer]
+const EXAM=[
+["r",2,"C4","Explain the use of one example of non-diegetic sound in a sitcom clip.","From a real BTEC mark scheme (Summer 2017). 1 mark for identifying, 1 for explaining.",["Canned laughter (1) tells the audience when to laugh (1)","Theme tune during the title sequence (1) identifies the sitcom (1)","Music between scenes (1) represents a change of time and place (1)","Music (1) establishes the tone or mood of the clip (1)","Song (1) creates a lively, upbeat mood (1)","Theme tune (1) is used for continuity (1)"],""],
+["r",2,"B4","Identify two other conventions of the sitcom genre.","From a real BTEC mark scheme (Summer 2017). The clip already showed canned laughter, so it was not accepted.",["Self-contained narrative (Todorov)","One-liners","Catchphrases","Stereotypical characters","Limited or recognisable locations","Limited cast","Recognisable everyday situations","Visual comedy / slapstick","Circular narrative","Binary opposite characters or personalities","Do NOT accept ‘canned laughter’ (already given)"],""],
+["r",4,"C5","Explain two ways setting has been used in a clip to create meaning for the audience.","From a real BTEC mark scheme: the clip was set in a cave. 1 mark per setting example (max 2) + 1 mark per explanation (max 2).",["Action set in a cave (1) adds depth and mystery (1)","Walls covered in moss and lichen (1) make it seem damp and old (1)","Vines climbing the pillars (1) suggest an exotic or tropical location (1)","Drawings and etchings on the walls (1) make the place seem old and daunting (1)","Pillars in the cave (1) suggest an ancient tomb (1)"],""],
+["s",2,"C1","Explain one way camerawork has been used in a clip to represent a character as powerful.","Use any trailer or clip you know.",["Identify a specific shot, angle or movement (1)","Explain how it makes the character seem powerful (1), e.g. low angle (1) makes them tower over the viewer and dominate the frame (1)"],"A low-angle shot is used as he walks towards the camera (1), making him tower over the audience so he seems dominant and threatening (1)."],
+["s",2,"C2","Explain one way lighting has been used to create meaning for the audience.","Think about Gran Torino, a horror clip or a music video.",["Identify the lighting technique (1): low key, high key, side, under, back, colour temperature","Explain its meaning (1)"],"Low-key lighting leaves half of Walt’s face in shadow (1), suggesting he is a hard, hidden character with a dark past (1)."],
+["s",2,"C5","Explain one way costume has been used to create meaning in a music video.","From the Intro to Music Videos lesson.",["Identify a specific costume item or colour (1)","Explain what it connotes about the artist or character (1)"],""],
+["s",2,"C3","Explain one way editing has been used to create meaning for the audience.","Any clip. Name the technique precisely.",["Identify a technique: fast cutting, cross-cutting, shot/reverse shot, montage, slow motion, jump cut (1)","Explain its effect on pace, tension or our view of a character (1)"],""],
+["s",4,"C4","Explain two ways sound has been used to represent the people in My Big Fat Gypsy Wedding.","From Lesson 3 / Lesson 5.",["Romantic, old-fashioned music as horses ride through the stream (1) suggests a noble, old-world lifestyle (1)","Music or voice-over choices that invite the audience to laugh at the participants (1) position them as figures of fun (1)","Voice-over (1) anchors the meaning and positions viewers as outsiders looking in (1)","Any other valid example with explanation"],""],
+["s",4,"A2","Explain two ways a stereotype is constructed in a sitcom character.","Use your Brooklyn Nine-Nine character.",["Costume, props or appearance (1) + what trait it signals (1)","Dialogue, catchphrase or actions (1) + what trait it signals (1)","Credit how the trait works as a shortcut to meaning (Dyer)"],""],
+["s",4,"C5","Explain two ways the design of a magazine cover appeals to its target audience.","Use Pride, GQ or any cover.",["Masthead, cover lines, main image, colour, typography or mode of address (1 each, max 2)","Explanation of the appeal to the specific audience (1 each, max 2)"],""],
+["l",10,"A2","Analyse how the male gaze is used in media texts. Use any media texts that you have studied.","Quality Street (1956), the Kazam advert, or a music video you know.",["Mulvey: the viewer is positioned as a heterosexual male","Camera lingering on the body, close-ups of body parts, slow tilts","Woman as object to be looked at; equated with the product","Intra-diegetic gaze: male characters looking","Effect: objectification, reinforcing patriarchal ideology","Possible oppositional or negotiated readings"],"In the 1956 Quality Street advert the women are dressed in the colours of the sweet wrappers, which equates them with the product: something attractive to be picked and consumed. This reflects Mulvey’s male gaze, as the viewer is positioned as a man looking at women as objects. The patriarchal narrative fits the 1950s context, but a modern audience would likely take an oppositional reading, seeing it as objectifying and outdated."],
+["l",10,"B2","Analyse the reasons why a media text may be interpreted differently by different audiences.","Big Mac or any advert from your notes.",["Preferred reading with evidence from the text","Negotiated reading","Oppositional reading","Aberrant reading for top marks","Link readings to GRACCESS factors (age, gender, cultural experience etc.)","Polysemy and anchorage"],""],
+["l",10,"B1","Analyse how media producers use selection, presence and absence to construct representations.","Syrian boy images, riot photos, the Bosnia image.",["Selection and cropping","What is present and what is left out","Anchorage by caption or headline","News agenda and ideology (Hall)","Effect on the audience’s understanding of the event"],""],
+["l",10,"C1","Analyse how camerawork and editing position the audience to identify with a character.","Rocky, Breaking Bad or your own example.",["Close-ups for emotion; POV shots to share the character’s view","Shot/reverse shot and eyeline matches","Editing pace","Identify versus alienate (Mulvey)","Effect: sympathy for, or distance from, the character"],""],
+["l",10,"A1","Youth can be represented in different ways in the media. Analyse how young people are represented using any media texts that you have studied.","e.g. Misfits trailer and Young Apprentice, or a music video.",["Define representation (Hall)","Dominant stereotype of youth: anti-social, lazy, threatening (WiJ research)","Detailed technical and visual examples from both texts","Similarities and differences","Reinforcing vs subverting stereotypes (Dyer)","Effects on young people and on society’s view of them","Judgement"],""],
+["l",20,"D1","Evaluate the possible effects on society of media representations. Use examples you have studied.","Adapted from a Pearson sample paper question.",["Education and information","Copycat behaviour","Stereotyping and self-fulfilling prophecy","Socialisation","Objectification","Desensitisation and disinhibition","Hypodermic vs active audience debate","Specific examples: Hitman trailer, soaps, MBFGW, Black youth","Balanced judgement about how strong the effects are"],""],
+["l",20,"D1","Evaluate how media texts challenge or reinforce dominant ideologies, using any media texts you have studied.","Lesson 38 homework question.",["Define ideology and dominant ideology","Examples that reinforce: Disney, talent shows, family values, consumerism","Examples that challenge: Sex and the City, Ms Marvel, Brooklyn Nine-Nine, Batwoman","Texts that do both (ambiguous)","Counter-ideology","Effect on audiences and society","Clear judgement: to what extent"],""],
+["l",20,"A1","Evaluate how far stereotypes in the media are changing, using any media texts you have studied.","Comics, sitcoms, soaps, magazines.",["Dyer: stereotypes evolve and can be challenged","Superheroes: mainly white, male, straight, able-bodied","Changes: Ms Marvel, female Thor, Batwoman relaunch, Northstar","Brooklyn Nine-Nine flipping stereotypes","Persisting stereotypes: soaps’ stock characters, objectification","Why: industry, audiences, social change","Judgement"],""]
+];
+
+const GEN={tech:["camerawork","lighting","editing","sound","setting","costume","props","colour","visual effects","figure expression","page layout"],grp:["gender","ethnicity","age","youth","social class","national identity","a place"],
+t:[[2,"Explain one way {t} has been used in this product to create meaning for the audience."],[4,"Explain two ways {t} has been used in this product to create meaning for the audience."],[2,"Explain one way {t} is used in this product to create meaning for the audience."],[4,"Explain two ways {t} has been used in this product to create meaning for the audience."],[10,"Analyse the representations of the characters in this product. You should reference each representation with relevant examples."],[10,"Analyse how {g} is represented using this product and/or any media texts that you have studied."],[10,"Analyse how {t} and {t2} are used to construct representations in this product."],[20,"Evaluate how media producers represent {g} in positive and negative ways, using this product and any media texts you have studied."]]};
+
+/* routing */
+const VIEWS=["home","topics","theory","terms","quiz","match","papers","bank","exam","admin"];
+let curTopic="A1";
+const show=v=>{if(!VIEWS.includes(v))v="home";VIEWS.forEach(x=>$("#v-"+x).hidden=x!==v);document.querySelectorAll("#nav button").forEach(b=>b.setAttribute("aria-current",b.dataset.v===v));};
+const route=()=>{const h=location.hash.slice(1);if(/^[A-D][1-5]$/.test(h)){curTopic=h;renderTopic();show("topics")}else show(h||"home")};
+document.querySelectorAll("#nav button").forEach(b=>b.onclick=()=>{location.hash=b.dataset.v;window.scrollTo(0,0)});
+window.addEventListener("hashchange",route);
+
+/* home */
+const prog=()=>{$("#pnum").textContent=store.done.length+"/"+TOPICS.length};
+const renderMap=()=>{$("#map").innerHTML=Object.keys(AREAS).map(a=>`<div class="col"><h3>${a}<span>${AREAS[a]}</span></h3>${TOPICS.filter(t=>t.id[0]===a).map(t=>`<button class="tile ${store.done.includes(t.id)?"done":""}" data-t="${t.id}"><span class="c">${t.id}</span><br>${t.title}</button>`).join("")}</div>`).join("");document.querySelectorAll("#map .tile").forEach(b=>b.onclick=()=>{remember();location.hash=b.dataset.t;window.scrollTo(0,0)});prog()};
+$("#cmdtable").innerHTML="<tr><th>Word</th><th>What to do</th></tr>"+CMDS.map(c=>`<tr><td><b>${c[0]}</b></td><td>${c[1]}</td></tr>`).join("");
+
+/* topics */
+const renderSide=()=>{$("#tside").innerHTML=TOPICS.map(t=>`<button data-t="${t.id}" aria-current="${t.id===curTopic}"><span class="c">${t.id}${store.done.includes(t.id)?" ✓":""}</span>${t.title}</button>`).join("");document.querySelectorAll("#tside button").forEach(b=>b.onclick=()=>{location.hash=b.dataset.t})};
+const renderTopic=()=>{const t=TOPICS.find(x=>x.id===curTopic)||TOPICS[0];const d=store.done.includes(t.id);
+$("#tbody").innerHTML=`<span class="chip">${t.id} · ${AREAS[t.id[0]]}</span><h2 style="margin-top:10px">${t.title}</h2><p class="lead">${t.sum}</p>
+<h3>Key points</h3><ul>${t.pts.map(p=>`<li>${p}</li>`).join("")}</ul>
+<h3>From your lessons</h3>${t.cases.map(c=>`<div class="case"><b>${c[0]}</b>${c[1]}</div>`).join("")}
+<div class="tip"><b>Exam tip</b>${t.tip}</div>
+<h3>Quick check</h3>${t.chk.map(c=>`<details><summary>${c[0]}</summary>${c[1]}</details>`).join("")}
+<div class="row" style="margin-top:16px"><button class="btn ${d?"alt":"gold"}" id="tdone">${d?"Revised ✓ (tap to undo)":"Mark as revised"}</button><button class="btn alt" id="tquiz">Quiz on area ${t.id[0]}</button></div>`;
+$("#tdone").onclick=()=>{store.done=d?store.done.filter(x=>x!==t.id):[...store.done,t.id];save();renderTopic();renderMap()};
+$("#tquiz").onclick=()=>{location.hash="quiz";startQuiz(t.id[0])};renderSide()};
+
+/* theory */
+$("#theory").innerHTML=THEORY.map(t=>`<div class="card"><span class="chip">${t[1]}</span><h3 style="margin-top:10px">${t[0]}</h3><p>${t[2]}</p><p class="mono" style="color:var(--soft);margin:0">Use it: “${t[3]}”</p></div>`).join("");
+
+/* terms */
+let termOrder=TERMS.slice();
+const renderTerms=()=>{const q=$("#tq").value.toLowerCase(),f=$("#tf").value;const list=termOrder.filter(t=>(!f||t[2]===f)&&(t[0]+" "+t[1]).toLowerCase().includes(q));$("#tcount").textContent=list.length+" terms";
+$("#terms").innerHTML=list.map(t=>`<div class="fc" tabindex="0" role="button" aria-label="${esc(t[0])}"><div class="in"><div class="f"><span class="mono" style="color:var(--goldd)">${t[2]} · ${AREAS[t[2]]}</span><b>${t[0]}</b></div><div class="b">${t[1]}</div></div></div>`).join("");
+document.querySelectorAll(".fc").forEach(c=>{c.onclick=()=>c.classList.toggle("flip");c.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();c.classList.toggle("flip")}}})};
+$("#tq").oninput=renderTerms;$("#tf").onchange=renderTerms;$("#tshuf").onclick=()=>{termOrder=shuffle(TERMS);renderTerms()};
+
+/* quiz */
+let Q=null;
+$("#qpick").innerHTML=[["","Mixed"],["A","A · Messages & theory"],["B","B · Decoding, semiotics, genre"],["C","C · Stylistic codes"],["D","D · Effects"]].map(x=>`<button class="btn alt" data-a="${x[0]}">${x[1]}</button>`).join("");
+document.querySelectorAll("#qpick button").forEach(b=>b.onclick=()=>startQuiz(b.dataset.a));
+function startQuiz(a){const pool=QZ.filter(q=>!a||q[0]===a);Q={a,qs:shuffle(pool).slice(0,10).map(q=>{const o=q[2].map((t,i)=>({t,c:i===q[3]}));return{q:q[1],o:shuffle(o)}}),i:0,s:0,wrong:[]};drawQ()}
+function drawQ(){const b=$("#qbox");if(Q.i>=Q.qs.length){const n=Q.qs.length,key="q"+(Q.a||"all");store.best[key]=Math.max(store.best[key]||0,Q.s);save();const txt=`BTEC Unit 1 quiz (${Q.a?"Area "+Q.a:"Mixed"}): ${Q.s}/${n}`;b.innerHTML=`<div class="card"><div class="big">${Q.s}/${n}</div><p style="margin-top:8px">${Q.s>=8?"Strong. Try another area.":Q.s>=5?"Getting there. Re-read the notes for the ones you missed.":"Go back to the topic notes, then try again."} Best on this device: ${store.best[key]}/${n}.</p>${Q.wrong.length?`<h3>Review</h3><ul>${Q.wrong.map(w=>`<li>${esc(w[0])} <b>${esc(w[1])}</b></li>`).join("")}</ul>`:""}<div class="row"><button class="btn gold" id="qcopy">Copy result</button><button class="btn alt" id="qagain">Try again</button></div></div>`;$("#qcopy").onclick=()=>copy(txt);$("#qagain").onclick=()=>startQuiz(Q.a);return}
+const q=Q.qs[Q.i];b.innerHTML=`<p class="mono">Question ${Q.i+1} of ${Q.qs.length} · score ${Q.s}</p><div class="bar"><i style="width:${Q.i/Q.qs.length*100}%"></i></div><h3>${esc(q.q)}</h3>${q.o.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o.t)}</button>`).join("")}<div id="qnext"></div>`;
+b.querySelectorAll(".opt").forEach(btn=>btn.onclick=()=>{const o=q.o[+btn.dataset.i];b.querySelectorAll(".opt").forEach((x,i)=>{x.disabled=true;if(q.o[i].c)x.classList.add("ok")});if(o.c)Q.s++;else{btn.classList.add("no");Q.wrong.push([q.q,q.o.find(x=>x.c).t])}$("#qnext").innerHTML=`<button class="btn" id="qn">${Q.i+1<Q.qs.length?"Next":"See score"}</button>`;$("#qn").onclick=()=>{Q.i++;drawQ()};$("#qn").focus()})}
+
+/* match */
+const sets=Object.keys(MATCH);
+$("#mpick").innerHTML=sets.map((s,i)=>`<button class="btn ${i?"alt":"gold"}" data-s="${esc(s)}">${s}</button>`).join("");
+document.querySelectorAll("#mpick button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#mpick button").forEach(x=>x.className="btn alt");b.className="btn gold";startMatch(b.dataset.s)});
+function startMatch(name){const pairs=MATCH[name];let sel=null,done=0,tries=0;const L=shuffle(pairs.map((p,i)=>({t:p[0],i}))),R=shuffle(pairs.map((p,i)=>({t:p[1],i})));
+$("#mbox").innerHTML=`<p class="mono" id="mstat">0/${pairs.length} matched</p><div class="mgrid"><div>${L.map(x=>`<button class="mi t" data-i="${x.i}" data-s="L">${esc(x.t)}</button>`).join("")}</div><div>${R.map(x=>`<button class="mi" data-i="${x.i}" data-s="R">${esc(x.t)}</button>`).join("")}</div></div><div id="mend"></div>`;
+$("#mbox").querySelectorAll(".mi").forEach(b=>b.onclick=()=>{if(b.classList.contains("done"))return;if(!sel||sel.dataset.s===b.dataset.s){if(sel)sel.classList.remove("sel");sel=b;b.classList.add("sel");return}tries++;if(sel.dataset.i===b.dataset.i){[sel,b].forEach(x=>{x.classList.remove("sel");x.classList.add("done");x.disabled=true});done++;$("#mstat").textContent=`${done}/${pairs.length} matched`;if(done===pairs.length){const txt=`BTEC Unit 1 match-up (${name}): ${pairs.length} pairs in ${tries} tries`;$("#mend").innerHTML=`<div class="card" style="margin-top:12px"><h3>Board cleared in ${tries} tries</h3><div class="row"><button class="btn gold" id="mcopy">Copy result</button><button class="btn alt" id="magain">Play again</button></div></div>`;$("#mcopy").onclick=()=>copy(txt);$("#magain").onclick=()=>startMatch(name)}}else{[sel,b].forEach(x=>{x.classList.add("bad");setTimeout(()=>x.classList.remove("bad"),300)});sel.classList.remove("sel")}sel=null})}
+
+/* exam */
+const timers={};
+const renderExam=()=>{const f=$("#ef").value;const list=EXAM.map((e,i)=>[e,i]).filter(([e])=>!f||(f==="s"&&e[1]<=4&&e[0]!=="r")||(f==="l"&&e[1]>=10)||(f==="r"&&e[0]==="r"));
+$("#exam").innerHTML=list.map(([e,i])=>{const mins=Math.round(e[1]*1.5*10)/10;return`<div class="card eq"><div class="eqh"><span class="marks">${e[1]} marks</span><span class="chip">${e[2]}</span>${e[0]==="r"?'<span class="chip">Real mark scheme</span>':""}<span class="timer" id="tm${i}">${fmt(mins*60)}</span><button class="btn alt" data-start="${i}" data-secs="${mins*60}" style="min-height:36px;padding:6px 12px">Start timer</button></div><div class="qt">${e[3]}</div><div class="ctx">${e[4]}</div><textarea id="ans${i}" aria-label="Your answer" placeholder="Type your answer here"></textarea><details style="margin-top:10px"><summary>Mark scheme points</summary><ul class="ms">${e[5].map(p=>`<li>${p}</li>`).join("")}</ul>${e[6]?`<p><b>Model answer:</b> ${e[6]}</p>`:""}</details><button class="btn alt" data-copy="${i}" style="margin-top:6px">Copy question and answer</button></div>`}).join("");
+document.querySelectorAll("[data-start]").forEach(b=>b.onclick=()=>{const i=b.dataset.start;clearInterval(timers[i]);let s=+b.dataset.secs;const el=$("#tm"+i);el.classList.remove("low");b.textContent="Restart";timers[i]=setInterval(()=>{s--;el.textContent=fmt(Math.max(s,0));if(s<=30)el.classList.add("low");if(s<=0){clearInterval(timers[i]);el.textContent="Time"}},1000)});
+document.querySelectorAll("[data-copy]").forEach(b=>b.onclick=()=>{const e=EXAM[b.dataset.copy];copy(`BTEC Unit 1 practice (${e[1]} marks)\nQ: ${e[3]}\n\n${$("#ans"+b.dataset.copy).value||"(no answer yet)"}`)})};
+const fmt=s=>Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0");
+$("#ef").onchange=renderExam;
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+$("#spin").onclick=()=>{const t=pick(GEN.t);let t1=pick(GEN.tech),t2=pick(GEN.tech.filter(x=>x!==t1));$("#genq").textContent=t[1].replace("{t}",t1).replace("{t2}",t2).replace("{g}",pick(GEN.grp));$("#genm").textContent=`${t[0]} marks · about ${Math.round(t[0]*1.5)} minutes`};
+
+/* ---------- past papers ---------- */
+const TYPES={one:"Explain one way (2)",two:"Explain two ways (4)",rep:"Analyse representations in a product (10)",ext:"Analyse / discuss a topic (10)",term:"Define a key term (2)",eval:"Evaluate essay (20)"};
+const AREAKEY={C:"Stylistic codes",A:"Representations",B:"Messages, audiences & theory",D:"Effects & ideology"};
+let PP=[],QS=[],sitting=null,sitTimer=null;
+const drafts=(()=>{try{return JSON.parse(localStorage.getItem("btecU1pp")||"{}")}catch(e){return{}}})();
+const saveDraft=()=>{try{localStorage.setItem("btecU1pp",JSON.stringify(drafts))}catch(e){}};
+const para=a=>a.map(x=>`<p>${esc(x)}</p>`).join("");
+const msHTML=q=>{let h="",inList=false;q.ind.forEach(([t,x])=>{if(t==="li"){if(!inList){h+="<ul class='ms'>";inList=true}h+=`<li>${esc(x)}</li>`}else{if(inList){h+="</ul>";inList=false}h+=/^Indicative content$/i.test(x)?"<p><b>Indicative content</b></p>":`<p>${esc(x)}</p>`}});if(inList)h+="</ul>";
+ if(q.lev.length)h+=`<p style="margin-top:12px"><b>Levels</b></p><div class="scroll"><table class="lv">${q.lev.map(l=>`<tr><td>Level ${esc(l.l)}<br><span class="mono">${esc(l.r)} marks</span></td><td>${esc(l.d)}</td></tr>`).join("")}</table></div>`;return h};
+const exHTML=q=>{let h=q.er.length?`<p><b>Examiner's comments</b></p>${para(q.er)}`:"";
+ if(q.ex.length)h+=`<p style="margin-top:12px"><b>Real learner answers</b></p>`+q.ex.map(b=>`<div class="exm"><div class="row"><span class="mk ${b.mk>=q.m*0.7?"hi":"lo"}">${b.mk}/${q.m}</span><span>${esc(b.c)}</span></div>${b.r.length?`<div class="resp">${para(b.r)}</div>`:""}</div>`).join("");
+ return h||"<p>No examiner comments for this question.</p>"};
+const MEDIA={jun24:{1:"1TJc1ikq9H8QwDHrO5xfZ4TBbuWQH0BUV",2:"1_GmO7KSm86772QcS2RnGpBHZ_oprouDE",3:"1pAD6pkKskDYLx1EKdueDObNq9yM0j80A"},jan25:{1:"1_OdtGE58R9SvcHQqTk-kGJwB6eZ0viqu",2:"1dZMbn2y2vOpbmCQE-S_7fuX9-pdkdOWS",3:"1I1v-m1SfWSCrPYrWODrva2B075pJIsDf"},jun25:{1:"1DNcLOqUybdhn7xJ-youOyp8OtgzCiASW",2:"1pc2f7q2GZOSoEwNIAeRs05IK1_LmerzR",3:"19beNiYVFlBg1ci0q3lwT0a1Shzl3Agrb"},jan26:{1:"1ooZmJOBMmg6YJZBEaQ8o5z53a54A6MCS",2:"1iFpjgL5-7sVoWGTGaZabVe2kVUeQbqJf",3:"1x9K6UCNH3OKjcc2Td0XBX5XAJB-iiY_0"},jun26:{1:"1URD1qRLaTcQNV5JQk9zk9_GHBBFJyxOn",2:"1OLYg2uB0B6PCeB1Xgpk6ny0Dy4u43Coh",3:"127B_D9Q57Mf7xDjr1XNLYsqLE7Wfgg7F"}};
+const prodLink=(sid,p)=>{const m=/(?:Clip|Media Product) (\d)/.exec(p),id=m&&MEDIA[sid]?.[m[1]];const img=/cover|Guide/i.test(p);return id?`<a class="watch" href="https://drive.google.com/file/d/${id}/view" target="_blank" rel="noopener">${img?"Open":"Watch"} ${esc(p)} ↗</a>`:esc(p)};
+const qid=q=>q.sid+"-"+q.n;
+const card=(q,inSit)=>{const id=qid(q),mins=q.m*1.5;return`<div class="card eq pq" id="pq-${id}"><div class="eqh"><span class="marks">${q.m} marks</span>${inSit?"":`<span class="chip">${esc(q.slabel)}</span>`}<span class="chip">Q${q.n}</span><span class="chip">${TYPES[q.t]}</span>${q.tags.map(t=>`<span class="chip">${esc(t)}</span>`).join("")}${inSit?"":`<span class="timer" id="pt-${id}">${fmt(mins*60)}</span><button class="btn alt" data-pts="${id}" data-secs="${mins*60}" style="min-height:36px;padding:6px 12px">Start timer</button>`}</div>
+ ${q.prod?`<div class="prod">${prodLink(q.sid,q.prod)} <span class="mono">· opens in Google Drive (sign in with your school account)</span></div>`:""}
+ <div class="qt">${esc(q.q)}</div>
+ <textarea data-d="${id}" aria-label="Your answer" placeholder="Type your answer here" style="${q.m>=10?"min-height:200px":""}">${esc(drafts[id]?.a||"")}</textarea>
+ <details data-ms="${id}" style="margin-top:10px"><summary>Mark scheme</summary></details>
+ <details data-ex="${id}"><summary>What the examiner said${q.ex.length?` and ${q.ex.length} real answers`:""}</summary></details>
+ <div class="self" style="margin-top:6px"><label for="sm-${id}">My mark</label><input type="number" min="0" max="${q.m}" id="sm-${id}" data-sm="${id}" value="${drafts[id]?.s??""}" inputmode="numeric"><span class="mono">/ ${q.m}</span><button class="btn alt" data-pcopy="${id}">Copy for Classroom</button></div></div>`};
+const wire=root=>{root.querySelectorAll("textarea[data-d]").forEach(t=>t.oninput=()=>{const k=t.dataset.d;drafts[k]={...(drafts[k]||{}),a:t.value};saveDraft()});
+ root.querySelectorAll("input[data-sm]").forEach(i=>i.oninput=()=>{const k=i.dataset.sm,q=QS.find(x=>qid(x)===k);let v=i.value===""?"":Math.max(0,Math.min(q.m,parseInt(i.value)||0));drafts[k]={...(drafts[k]||{}),s:v};saveDraft();if(sitting)sitTotal()});
+ root.querySelectorAll("details[data-ms]").forEach(d=>d.ontoggle=()=>{if(d.open&&!d.dataset.done){d.insertAdjacentHTML("beforeend",msHTML(QS.find(x=>qid(x)===d.dataset.ms)));d.dataset.done=1}});
+ root.querySelectorAll("details[data-ex]").forEach(d=>d.ontoggle=()=>{if(d.open&&!d.dataset.done){d.insertAdjacentHTML("beforeend",exHTML(QS.find(x=>qid(x)===d.dataset.ex)));d.dataset.done=1}});
+ root.querySelectorAll("[data-pts]").forEach(b=>b.onclick=()=>{const i=b.dataset.pts;clearInterval(timers[i]);let s=+b.dataset.secs;const el=document.getElementById("pt-"+i);el.classList.remove("low");b.textContent="Restart";timers[i]=setInterval(()=>{s--;el.textContent=fmt(Math.max(s,0));if(s<=30)el.classList.add("low");if(s<=0){clearInterval(timers[i]);el.textContent="Time"}},1000)});
+ root.querySelectorAll("[data-pcopy]").forEach(b=>b.onclick=()=>{const k=b.dataset.pcopy,q=QS.find(x=>qid(x)===k),dr=drafts[k]||{};copy(`BTEC Unit 1 ${q.slabel} Q${q.n} (${q.m} marks)\n${q.q}\n\n${dr.a||"(no answer yet)"}\n\nMy mark: ${dr.s!==undefined&&dr.s!==""?dr.s:"?"}/${q.m}`)})};
+const renderPList=()=>{const fs=$("#fs").value,ft=$("#ft").value,fg=$("#fg").value,fq=$("#fq").value.toLowerCase();
+ const list=QS.filter(q=>(!fs||q.sid===fs)&&(!ft||q.t===ft)&&(!fg||q.tags.includes(fg))&&(!fq||q.q.toLowerCase().includes(fq)));
+ $("#pcount").textContent=`${list.length} question${list.length===1?"":"s"} · ${list.reduce((a,q)=>a+q.m,0)} marks`;
+ $("#plist").innerHTML=list.map(q=>card(q,false)).join("")||"<p>No questions match. Try clearing a filter.</p>";wire($("#plist"))};
+const gradeFor=(gb,t)=>t>=gb.D?"Distinction":t>=gb.M?"Merit":t>=gb.P?"Pass":t>=gb.N?"Near pass":"U";
+const sitTotal=()=>{const s=PP.find(x=>x.id===sitting);let t=0,n=0;s.qs.forEach(q=>{const v=drafts[s.id+"-"+q.n]?.s;if(v!==undefined&&v!==""){t+=+v;n++}});$("#sitm").textContent=`${t}/80 · ${n}/12 marked · ${n?gradeFor(s.gb,t)+" on "+s.label+" boundaries":"mark each question with the mark scheme"}`};
+const sit=id=>{const s=PP.find(x=>x.id===id);sitting=id;$("#pfilters").hidden=true;const box=$("#sit");box.hidden=false;
+ box.innerHTML=`<div class="sitbar"><div><b>${esc(s.label)} paper</b><div class="mono" id="sitm" style="color:#cfc6b3"></div></div><span class="timer" id="sitt">2:00:00</span><div class="row"><button class="btn gold" id="sitgo">Start 2-hour timer</button><button class="btn alt" id="sitcopy">Copy my paper</button><button class="btn alt" id="sitx">Close paper</button></div></div>
+ <div class="card" style="margin-bottom:14px"><b>Products:</b><br>${s.products.map(p=>prodLink(s.id,p)).join("<br>")}<p class="mono" style="margin:6px 0 0">Open each one in a new tab and put it side by side with this page, like in the real exam. Watch each product in full first. Write your answers, then open each mark scheme and give yourself a mark.</p></div>`+s.qs.map(q=>card(QS.find(x=>x.sid===id&&x.n===q.n),true)).join("");
+ wire(box);sitTotal();
+ $("#sitgo").onclick=()=>{clearInterval(sitTimer);let t=7200;$("#sitgo").textContent="Restart timer";sitTimer=setInterval(()=>{t--;const h=Math.floor(t/3600),m=Math.floor(t%3600/60),sec=t%60;$("#sitt").textContent=`${h}:${String(m).padStart(2,"0")}:${String(sec).padStart(2,"0")}`;if(t<=0){clearInterval(sitTimer);$("#sitt").textContent="Time"}},1000)};
+ $("#sitcopy").onclick=()=>{let t=0;copy(`BTEC Unit 1 – ${s.label} paper\n\n`+s.qs.map(q=>{const d=drafts[s.id+"-"+q.n]||{};if(d.s!==undefined&&d.s!=="")t+=+d.s;return`Q${q.n} (${q.m}) ${q.q}\n${d.a||"(blank)"}\nMy mark: ${d.s??"?"}/${q.m}`}).join("\n\n")+`\n\nTOTAL: ${t}/80`)};
+ $("#sitx").onclick=()=>{clearInterval(sitTimer);sitting=null;box.hidden=true;box.innerHTML="";$("#pfilters").hidden=false};
+ box.scrollIntoView({behavior:"smooth"})};
+const jumpQ=(sid,n)=>{$("#fs").value=sid;$("#ft").value="";$("#fg").value="";$("#fq").value="";if(sitting)$("#sitx").click();renderPList();const el=document.getElementById(`pq-${sid}-${n}`);if(el){el.scrollIntoView({behavior:"smooth"});el.querySelector("details[data-ms]").open=true}};
+const initPapers=()=>{QS=PP.flatMap(s=>s.qs.map(q=>({...q,sid:s.id,slabel:s.label})));
+ const order=[...PP].reverse();
+ $("#pat").innerHTML=`<tr><th>Q</th>${order.map(s=>`<th>${esc(s.label)}</th>`).join("")}</tr>`+[...Array(12)].map((_,i)=>{const q0=PP[0].qs[i];return`<tr><th>Q${i+1}<br><span class="mono">${q0.m} marks</span></th>${order.map(s=>{const q=s.qs[i];return`<td class="${q.area[0]||""}"><button data-j="${s.id}" data-n="${q.n}">${esc(q.tags.join(", ")||TYPES[q.t])}</button></td>`}).join("")}</tr>`}).join("");
+ $("#pat").insertAdjacentHTML("afterend",`<div class="key">${Object.entries(AREAKEY).map(([k,v])=>`<span class="${k}">${v}</span>`).join("")}</div>`);
+ $("#pat").querySelectorAll("button[data-j]").forEach(b=>b.onclick=()=>{remember();jumpQ(b.dataset.j,+b.dataset.n)});
+ $("#series").innerHTML=order.map(s=>`<div class="card"><h3>${esc(s.label)}</h3><p class="mono" style="margin:0 0 6px">${esc(s.window)}</p><p style="font-size:14px;margin:0">${s.products.map(p=>prodLink(s.id,p)).join("<br>")}</p><div class="gb">${["D","M","P","N"].map(k=>`<div><b>${s.gb[k]}</b>${{D:"Dist",M:"Merit",P:"Pass",N:"Near"}[k]}</div>`).join("")}</div><button class="btn gold" data-sit="${s.id}" style="width:100%">Sit this paper</button></div>`).join("");
+ $("#series").querySelectorAll("[data-sit]").forEach(b=>b.onclick=()=>{remember();sit(b.dataset.sit)});
+ $("#fs").insertAdjacentHTML("beforeend",order.map(s=>`<option value="${s.id}">${esc(s.label)}</option>`).join(""));
+ $("#ft").insertAdjacentHTML("beforeend",Object.entries(TYPES).map(([k,v])=>`<option value="${k}">${v}</option>`).join(""));
+ const tg=[...new Set(QS.flatMap(q=>q.tags))].sort();$("#fg").insertAdjacentHTML("beforeend",tg.map(t=>`<option>${esc(t)}</option>`).join(""));
+ ["#fs","#ft","#fg"].forEach(x=>$(x).onchange=renderPList);$("#fq").oninput=renderPList;$("#fclear").onclick=()=>{["#fs","#ft","#fg","#fq"].forEach(x=>$(x).value="");renderPList()};
+ const latest=PP[PP.length-1];$("#eradvice").innerHTML=`<h3>What examiners keep saying</h3><p class="mono" style="color:var(--soft)">From the ${esc(latest.label)} examiner's report, plus the advice repeated in every report since June 2024.</p><ul>${latest.summary.map(x=>`<li>${esc(x)}</li>`).join("")}<li>A sentence or two is enough for the 2 and 4-mark questions. Save your time for the 10 and 20-mark questions.</li><li>Always name a specific text: not ‘music videos’ or ‘magazines’, and not a social media platform or celebrity on its own.</li></ul>`;
+ renderPList()};
+fetch("pastpapers.json").then(r=>r.json()).then(d=>{PP=d;initPapers();renderBank()}).catch(()=>{$("#plist").innerHTML="<p>The past papers couldn't load. Refresh the page to try again.</p>"});
+
+/* ---------- question bank ---------- */
+const OLDQ={"1":[["Explain one way that continuity editing has been used in Clip 1 to create meaning for the audience.",2],["Explain one way in which props have been used in Clip 1 to appeal to the audience.",2],["Explain one way that colour has been used in Image 1 to create meaning for the audience.",2],["Explain one way an editing technique has been used in Clip 1 to create meaning for the audience.",2],["Explain one way sound has been used within Clip A to create meaning for the audience.",2],["Explain one way font styles have been used to represent the brand image of Red Tape shoes in Image 1.",2],["Explain the use of one example of non-diegetic sound in Clip A.",2]],"2":[["Explain two ways camerawork has been used in Clip 1 to create meaning for the audience.",4],["Explain two ways that camerawork has been used in Clip 1 to create meaning for the audience.",4],["Explain one way that images are used in Image 1 to create meaning for the audience.",2],["Explain one way visual effects have been used in Clip 1 to create meaning for the audience.",2],["Explain one way that colour has been used in Clip A to attract an audience.",2],["Explain one way the figure expression of the women in Image 1 creates meaning for the audience.",2],["Canned laughter is a convention of the sitcom genre. Identify two other conventions of sitcoms.",2]],"3":[["Explain one way the visual effects used in Clip 1 create meaning for the audience.",2],["Explain how two examples of visual effects have been used in Clip 2 to create meaning for the audience.",4],["Explain one way that words are used in Image 2 to create audience interest in the film.",2],["Explain one way camera movements have been used in Clip 1 to create meaning for the audience.",2],["Explain two ways camerawork has been used in Clip B to create meaning for the audience.",4],["Explain one way the characters or scenery have been staged to create meaning for the audience in Image 2.",2],["Explain one example of how camerawork is used in Clip C.",2]],"4":[["Explain two ways props have been used in Clip 2 to create meaning for the audience.",4],["Digital games provide the player with different perspectives. Explain one way that the player's perspective has been used in Clip 2 to engage the audience.",2],["Explain two ways that layout is used in Image 2 to create meaning for the audience.",4],["Explain two ways props have been used in Clip 2 to create meaning for the audience.",4],["Explain one way lighting has been used in Clip C to create meaning for the audience.",2],["Explain two ways colour has been used to create meaning for the audience In Image 2.",4],["Explain one example of how costume and/or props are used to represent the character of Bubble. Explain one example of how dialogue is used to represent the character of Bubble.",4]],"5":[["Explain two ways lighting has been used in Clip 2 to create meaning for the audience.",4],["Explain two ways setting has been used in Clip 3 to create meaning for the audience.",4],["Explain two ways editing techniques have been used in Clip 1 to create audience interest.",4],["Explain two ways lighting has been used in Clip 2 to create meaning for the audience.",4],["Explain two ways that editing has been used in Clip C to create meaning for the audience.",4],["Explain two ways that camerawork has been used to create meaning for the audience in Video Clip A.",4],["Explain two examples of how props have been used in Clip D to represent Edina’s wealthy lifestyle in the 1990s.",4]],"6":[["Explain one way costume has been used in Clip 3 to create meaning for the audience.",2],["Explain one way lighting has been used in Clip 3 to create meaning for the audience.",2],["Explain two ways mise-en-scène has been used in Clip 2 to create meaning for the audience.",4],["Explain two ways that costume has been used in Clip 3 to create meaning for the audience.",4],["Explain two ways the audience is positioned in Clip D to entice the gamer into the game environment of Mass Effect Andromeda.",4],["Explain two ways sound has been used to deliver meanings for the audience in Video Clip A.",4],["Explain two ways editing, camerawork or sound are used to create meaning in Clip B.",4]],"7":[["Analyse the representations of the characters used in Clip 3. You should reference each representation with relevant examples from the clip.",10],["Analyse how sound has been used in Clip 3 to create meaning for the audience.",10],["Analyse how masculinity is represented in Clip 1. You should reference each representation with relevant examples from the text.",10],["Analyse the representations of the characters and/or places used in Clip 3. You should reference each representation with relevant examples from the Clip.",10],["The opening sequence of Clip D makes use of mise-en-scène. Analyse how mise-en-scène has been used to create meaning.",10],["Video Clip B ‘We’re the Superhumans’ was created for the Rio 2016 Paralympic Games. Analyse how editing and sequencing have been used to represent the characters as ‘superhuman’.",10],["Edina and Saffy are mother and daughter. Compare how Saffy and Edina are represented in Clip C.",10]],"8":[["Analyse how narrative structures are used to create meaning for the audience within any media text that you have studied.",10],["Analyse how the characters have been represented in Clip 4.",10],["Analyse why the media industry uses stereotypes in its products. Use any of the clips provided and/or any other media texts that you have studied.",10],["Analyse how narrative structures have been used in Clip 3, and/or any other media text that you have studied, to create meaning for the audience.",10],["Analyse how one character has been represented within Clip C.",10],["Discuss how youth is represented in the media today using Video Clip A and/or any media text that you have studied.",10],["Discuss the effect of subverting stereotypes using any media texts you have studied.",10]],"9":[["Explain what is meant by ‘hybrid genre’ using one example from any media text that you have studied.",2],["Explain what is meant by the term ‘intertextuality', using one example from any media text that you have studied.",2],["Explain the term ‘hypodermic model', using one example from any media text that you have studied.",2],["Explain what is meant by the term semiotics, using one example from any media text you have studied.",2],["Explain what is meant by the term 'polysemy', using one example from any media text that you have studied.",2],["Explain what is meant by the term ‘preferred reading’, using one example from any media text that you have studied.",2],["Explain what is meant by the term ‘decoding a media product’ using one example from any media text that you have studied.",2]],"10":[["Gender and sexuality can be represented in diverse ways in the media. Analyse how gender and/or sexuality are represented using the clips provided and/or any media texts that you have studied.",10],["Discuss why media producers make use of stereotypical characters. Use any of the clips provided and/or any other media texts that you have studied as examples.",10],["The genre of a media product is recognised by the codes and conventions that are used. Analyse how generic codes and conventions have been used in the clips and/or any media texts you have studied.",10],["Sexual orientation can be represented in positive and negative ways in the media. Analyse how sexual orientation is represented in the media using Clip 4 and/or any other media texts that you have studied as examples.",10],["Analyse why media producers make use of stereotypical characters. Use any of the clips provided and/or media texts that you have studied as examples.",10],["Video Clip C for the Lego Star Wars game contains many intertextual references. Analyse the use of intertextual references within Video Clip C and/or any other media text that you have studied.",10],["Analyse how the character of Patsy has been represented.",10]],"11":[["There are debates about whether the media can have an impact on individuals, groups and society. Discuss whether the media can cause changes in the behaviour or attitudes of the audience.",10],["Discuss how the uses and gratifications theory relates to choices in media consumption. Use any of the clips provided and/or any other media texts that you have studied as examples.",10],["The same media text can be read in many different ways. Analyse the reasons why a media text may be read in different ways by the audience. Use one of the clips/images provided or one media text that you have studied.",10],["Analyse how the objectification of women is used in media texts. Use any of the clips provided and/or media texts you have studied as examples.",10],["Discuss how the uses and gratifications theory relates to individual choices in media consumption. Use any of the clips provided and/or media texts that you have studied as examples.",10],["It is argued that media texts can cause copycat behaviour. Discuss how media texts could cause copycat behaviour, with reference to any media texts that you have studied.",10],["Using any media text that you have studied, discuss how age has been represented.",10]],"12":[["Evaluate how media producers use or subvert stereotypes, using the clips provided and/or any media texts that you have studied.",20],["There are many different genres and sub-genres in the different media sectors. Evaluate genre codes and conventions and how they have developed over time. Use any of the clips provided and/or any other media texts that you have studied.",20],["The film Black Panther was praised for containing positive representations of black culture. Evaluate how the media represents different races and cultures. Use any of the clips provided and/or any other media texts that you have studied.",20],["The media can have an impact on individuals, groups and society. Evaluate how the media can affect changes in the behaviour or attitudes of the audience. Use any of the clips provided and/or any other media texts you have studied.",20],["Genres often meet audience expectations. However, some genres subvert expectations. Evaluate how genre codes, conventions and representations are used to meet or subvert expectations. Use any of the clips provided and/or media texts that you have studied as examples.",20],["Evaluate how women are represented as objects for the male gaze, using any media texts that you have studied.",20],["Using any media texts that you have studied, evaluate the way media texts either challenge or reinforce dominant ideologies.",20]]};
+const OLDN=["Older paper A (newest)","Older paper B","Older paper C","Older paper D","Older paper E","Older paper F","Older paper G (first exam)"];
+const QLABEL={1:"Explain",2:"Explain",3:"Explain",4:"Explain",5:"Explain",6:"Explain",7:"Analyse a product",8:"Analyse / discuss",9:"Define a key term",10:"Analyse / discuss",11:"Discuss / analyse",12:"Evaluate"};
+const renderBank=()=>{if(!PP.length)return;const fq=$("#bq").value,inc=$("#bold").checked,ss=$("#bs").value.toLowerCase();let total=0;
+ $("#bank").innerHTML=[...Array(12)].map((_,i)=>i+1).filter(n=>!fq||n==fq).map(n=>{
+  const rows=[...PP].reverse().map(s=>{const q=s.qs[n-1];return{src:s.label,m:q.m,t:q.q,sid:s.id,n}}).concat(inc?OLDQ[n].map((x,k)=>({src:OLDN[k],m:x[1],t:x[0],old:1})):[]).filter(r=>!ss||r.t.toLowerCase().includes(ss));
+  total+=rows.length;if(!rows.length)return"";
+  const ms=[...new Set(rows.map(r=>r.m))].sort((a,b)=>a-b).join(" or ");
+  return`<div class="bq"><h3>Q${n} · ${QLABEL[n]}<span>${ms} marks</span></h3>${rows.map(r=>`<div class="brow ${r.old?"old":""}"><span class="src">${esc(r.src)}</span><span class="marks" style="justify-self:start">${r.m} marks</span><span class="t">${esc(r.t)}${r.old?"":`<button class="go" data-j="${r.sid}" data-n="${r.n}">Mark scheme →</button>`}</span></div>`).join("")}</div>`}).join("");
+ $("#bcount").textContent=`${total} questions`;
+ $("#bank").querySelectorAll(".go").forEach(b=>b.onclick=()=>{remember();location.hash="papers";setTimeout(()=>jumpQ(b.dataset.j,+b.dataset.n),50)})};
+$("#bq").insertAdjacentHTML("beforeend",[...Array(12)].map((_,i)=>`<option value="${i+1}">Q${i+1}</option>`).join(""));
+$("#bq").onchange=renderBank;$("#bold").onchange=renderBank;$("#bs").oninput=renderBank;
+
+/* ---------- exam admin ---------- */
+const EXAM_DAY=new Date(2027,4,24,9,0);
+const DATES=[
+["2027-02-12","s","Finish first pass of every topic","All 12 topic notes marked as revised on the spec map; every quiz area at 8/10 or better."],
+["2027-02-15","s","February half term: first full paper","Sit the January 2026 paper with the 2-hour timer, then mark it with the mark scheme."],
+["2027-03-19","t","Pearson entry deadline","BTEC Nationals entries for the summer series (Pearson key dates guide). Late entries cost more."],
+["2027-03-26","s","Key terms and 20-mark essays","Know every key term well enough to define it and give an example (Q9). Write one 20-mark essay and mark it."],
+["2027-03-29","s","Easter: second full paper","Sit the June 2026 paper, timed. Compare your mark with the grade boundaries."],
+["2027-04-30","t","BTEC cohort confirmation deadline","Term-time checkpoint 2 on Pearson's key dates guide."],
+["2027-05-14","s","Final timed paper","Sit the June 2025 paper. Re-read the examiner advice on the Past papers tab."],
+["2027-05-21","b","Get ready","Bring working headphones. Know your learner registration number. Practise having the answer booklet and products side by side."],
+["2027-05-22","t","Interactive PDF booklet released","48 hours before the window opens. Exams Officer downloads the media files (golden padlock) and checks every video plays with sound."],
+["2027-05-24","b","Unit 1 exam, 9am, 2 hours","Provisional date. Play the audio-visual check file first, then watch the products and answer all 12 questions."],
+["2027-05-27","t","Upload deadline","Completed interactive PDFs uploaded to Pearson within 2 working days of the window closing. Authentication sheets kept in school."],
+["2027-08-04","t","Results to centres","Level 3 results released to centres (embargoed)."],
+["2027-08-12","b","Results day","Level 3 results released to students."]];
+const GUIDE={s:`<div class="card"><h3>On the day</h3><ul>
+<li>Bring <b>headphones</b> (your own or the school's).</li>
+<li>Open the resource materials folder and play the <b>audio visual check</b> file. If you can't hear it, tell the invigilator before the exam starts.</li>
+<li>Arrange the screen so the answer booklet and the products are <b>side by side</b> in two windows.</li>
+<li>Fill in your name, centre number and <b>learner registration number</b> at the top of the booklet.</li>
+<li>The booklet is an interactive PDF in Adobe Reader. <b>Type your answers in the boxes</b>; they expand as you type.</li>
+<li><b>Save the PDF regularly.</b> Don't use ‘Save As’ or ‘Print to PDF’.</li>
+<li>Name the file with your registration number and surname, e.g. <span class="kbd">J69348Smith</span>, as the paper tells you.</li>
+<li>Watch each product in full before answering its questions. You can pause and rewind as much as you like.</li></ul></div>
+<div class="card sect"><h3>Your revision plan</h3><p>The dates on the left are a suggested plan built around the school holidays. Use the <a href="#papers">Past papers</a> tab for each full paper and copy your total into Google Classroom.</p></div>`,
+t:`<div class="card"><h3>Administrative Support Guide (v4.0, 20/08/26)</h3>
+<p><b>Assessment:</b> set task, onscreen exam. 2 hours, timetabled by the centre within the window. High control, supervised. Secure web release via the BTEC Secure Area.</p>
+<p><b>Before</b></p><ul><li>Read the instructions on the live material, the JCQ ICE and Pearson's ICEA documents.</li><li>Keep Pearson materials secure until the window opens. Don't discuss exam content with learners.</li><li>Check learners are registered and entered for the correct assessment and series, and know their timetabled session.</li><li>Install and test <b>Adobe Reader</b> on every exam machine.</li></ul>
+<p><b>Preparing the machines</b></p><ul><li>The Exams Officer downloads the media from the ‘golden padlock’ on Pearson's secure test page (needs EO admin rights and entries for the series). Check the series date in the file name.</li><li>The zip holds the media files and an ‘audio-visual check’ file. The interactive PDF booklet arrives 48 hours before the window.</li><li>Check every video for playability and sound levels, then upload the folder, the AV check file and the PDF booklet to each learner's computer.</li><li>Every learner needs headphones.</li></ul>
+<p><b>During</b></p><ul><li>Exam conditions under ICEA and JCQ ICE. Learners play the AV check before starting, then work independently with the materials and booklet.</li><li>Mark absent or withdrawn learners as ‘Absent’ on the attendance register; everyone else ‘Present’.</li></ul>
+<p><b>After</b></p><ul><li>Upload one completed interactive PDF per learner, unchanged, within <b>2 working days</b> of the window closing (check the series timetable).</li><li>Signed authentication sheets stay in school; they no longer go to Pearson. No paper attendance register needed.</li></ul>
+<p><b>Use of AI</b> (generic NEA guidance in the guide): where AI is allowed, learners keep the original question, the AI output, the tool's name, the date and the sources, and submit them with their work. It doesn't apply to this supervised exam.</p></div>
+<div class="card sect"><h3>Past paper media</h3><p>The past paper products are in the <b>BTEC Unit 1</b> folder on Greg\'s Google Drive (one folder per paper), shared with Loxford accounts only. Each question in the Past papers tab links straight to its product, so students must be signed in with their school Google account.</p></div>`};
+let audience="s";
+const renderAdmin=()=>{const today=new Date();today.setHours(0,0,0,0);const list=DATES.filter(d=>d[1]==="b"||d[1]===audience);const nextI=list.findIndex(d=>new Date(d[0]+"T23:59")>=today);
+ $("#tlh").textContent=audience==="s"?"Your key dates":"Key dates for staff";
+ $("#tl").innerHTML=`<ul class="tl">${list.map((d,i)=>{const dt=new Date(d[0]+"T12:00");return`<li class="${i<nextI||nextI<0?"past":i===nextI?"next":""}"><span class="d">${dt.toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"})}</span><div><b>${d[2]}</b><small>${d[3]}</small></div></li>`}).join("")}</ul>`;
+ $("#guide").innerHTML=GUIDE[audience]};
+$("#aud").querySelectorAll("button").forEach(b=>b.onclick=()=>{audience=b.dataset.a;$("#aud").querySelectorAll("button").forEach(x=>x.className="btn "+(x===b?"gold":"alt"));renderAdmin()});
+{const days=Math.ceil((EXAM_DAY-new Date())/864e5);const txt=days>0?days:"0";$("#cdn").textContent=days>0?days+" days":"Exam done";$("#cd2").textContent=txt;if(days<=0){$("#cd2l").textContent="The exam window has passed"}}
+renderAdmin();
+
+/* full screen */
+{const de=document.documentElement,fsb=$("#fsb");const req=de.requestFullscreen||de.webkitRequestFullscreen,ex=document.exitFullscreen||document.webkitExitFullscreen;const cur=()=>document.fullscreenElement||document.webkitFullscreenElement;
+if(req){fsb.hidden=false;const upd=()=>{const on=!!cur();fsb.textContent=on?"Exit full screen":"Full screen";de.classList.toggle("fs",on)};
+fsb.onclick=()=>{try{const p=cur()?ex.call(document):req.call(de);if(p&&p.catch)p.catch(()=>toast("Full screen isn't available here"))}catch(e){toast("Full screen isn't available here")}};
+document.addEventListener("fullscreenchange",upd);document.addEventListener("webkitfullscreenchange",upd)}}
+
+renderMap();renderTopic();renderTerms();startQuiz("");startMatch(sets[0]);renderExam();route();
+}
+</script>
