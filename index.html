@@ -287,6 +287,7 @@ nav button[aria-current=true]{background:var(--gold);color:#14120f}
  <div class="tools"><select id="csf" aria-label="Filter case studies"></select></div>
  <div class="scroll" style="margin-bottom:22px"><table class="csm" id="csm"></table></div>
  <div id="cscards"></div>
+ <div class="card sect"><h3>More texts from your lessons</h3><p style="color:var(--soft);font-size:15px">Swap any of these in, or use them as an extra example for one representation.</p><div class="scroll"><table id="csmore"></table></div></div>
 </section>
 
 <section id="v-terms" hidden>
@@ -759,7 +760,7 @@ fetch("pastpapers.json").then(r=>r.json()).then(d=>{PP=d;initPapers();renderBank
 const REPS=[["gender","Gender"],["ethnicity","Ethnicity"],["age","Age"],["sexuality","Sexuality"],["social","Social groups"],["places","Places"]];
 const VERD={c:"Conforms",s:"Challenges",b:"Both"};
 const CS=[
-{id:"gt",core:1,title:"Gran Torino",sector:"Film",info:"2008 · dir. Clint Eastwood · Warner Bros",drive:"",
+{id:"gt",core:1,title:"Gran Torino",sector:"Film",info:"2008 · dir. Clint Eastwood · Warner Bros",drive:[["1B5sxFda1YOlBMoyeePwuLvlQC8-brYlk","Watch the clip"]],
  why:"The most useful text on the list. Walt Kowalski, a widowed Korean War veteran, is the last white man on a Detroit street that's now mostly Hmong. He moves from open racism to protecting his neighbours Thao and Sue.",
  reps:{gender:["b",["Hegemonic masculinity everywhere: guns, tools, beer and his prized 1972 Gran Torino. The car and the rifle are props that define his manhood. (Conforms)","He teaches Thao to ‘talk like a man’ at the barber's, so masculinity is shown as a performance that can be learned. (Conforms, but exposes it)","The ending replaces violence with sacrifice: he faces the gang unarmed, reaching for a lighter, not a gun. (Challenges)"]],
   ethnicity:["b",["Walt's racist slurs at the start represent an older generation's prejudice. Low-angle shots and his growl position us to find him intimidating.","The Hmong family is shown with warmth: food, community and Sue's confident, witty dialogue. (Challenges)","The gangs (Hmong, Black and Latino) are shown as criminal youths, which reinforces a stereotype of minority youth. (Conforms)"]],
@@ -777,7 +778,7 @@ const CS=[
   social:["s",["The police are a diverse, likeable workplace family, not the usual tough-cop stereotype."]]},
  theory:[["Dyer","Stereotypes are a shortcut to meaning, then subverted for comedy"],["Genre","Sitcom conventions: workplace setting, ensemble cast, recurring gags, self-contained episodes"],["Uses & gratifications","Entertainment and diversion; personal identity for audiences who see themselves represented"],["Audience readings","Preferred: inclusive and funny. Oppositional: police shown too positively"]],
  tags:["Gender","Ethnicity","Age","Social groups","Archetypes & stereotypes","Genre","Uses & gratifications","Audience readings"]},
-{id:"bfgw",core:1,title:"My Big Fat Gypsy Wedding",sector:"TV documentary / reality",info:"2010– · Channel 4",drive:"",
+{id:"bfgw",core:1,title:"My Big Fat Gypsy Wedding",sector:"TV documentary / reality",info:"2010– · Channel 4",drive:[["1UYLL112uuJ5_JHl7aa5XtI-Qw-5m19zb","Watch the clip"]],
  why:"Our main example of a group being represented negatively and disproportionately. Covers every representation and is perfect for Hall's re-presentation.",
  reps:{ethnicity:["c",["Over 300,000 Gypsies and Travellers live in Britain, but media coverage is disproportionate and mostly negative.","Irish Travellers are only about 10% of the community, yet the series presents them as if they were all Gypsies and Travellers. (Homogeny)","The ‘Bigger. Fatter. Gypsier.’ advertising slogan: would the same phrase be used about any other ethnic group?"]],
   gender:["c",["Young brides in enormous, revealing dresses, filmed as spectacle and sexualised.","Traditional gender roles: women marry young and run the home, men work and fight."]],
@@ -786,13 +787,13 @@ const CS=[
   places:["b",["Caravan sites and Traveller camps contrasted with the lavish, over-the-top wedding venues."]]},
  theory:[["Hall","A re-presentation: selection, editing and voice-over construct a version of the community from the producer's point of view"],["Documentary conventions","Authoritative voice-over anchors meaning; ‘real’ footage persuades us it's true"],["Sound","Old-fashioned romantic music as horses ride through a stream suggests a noble, old-world lifestyle, while other music invites us to laugh"],["Effects","Negative stereotyping and its possible effect on how Travellers are treated"],["Audience readings","Oppositional reading by Traveller audiences who feel misrepresented"]],
  tags:["Ethnicity","Gender","Age","Social groups","Places","Reality & re-presentation","Effects of the media","Audience readings"]},
-{id:"pink",core:1,title:"Pink – Stupid Girl",sector:"Music video",info:"2006 · used as Clip 3 in the June 2024 exam",drive:"1pAD6pkKskDYLx1EKdueDObNq9yM0j80A",
+{id:"pink",core:1,title:"Pink – Stupid Girl",sector:"Music video",info:"2006 · used as Clip 3 in the June 2024 exam",drive:[["1pAD6pkKskDYLx1EKdueDObNq9yM0j80A","Watch the video"]],
  why:"A satirical music video that mocks female stereotypes. You can also practise on the real June 2024 exam questions about it.",
  reps:{gender:["s",["Pink parodies the ‘ditzy’ celebrity: walking into a door, buying a dog as a fashion accessory, pulling a tab to inflate her breasts. Exaggeration exposes the stereotype. (Challenges)","A woman in a suit on a podium is a presidential figure, shown as an alternative role model.","The angel (dressed in white) and devil (in red) at the girl's shoulders represent the choice of who to become."]],
   age:["s",["The little girl in boyish clothes holds a Barbie, juxtaposing the idealised doll with who she is. She's choosing her identity.","The 1950s woman on the black-and-white TV with a pointer represents old-fashioned instruction on how girls should behave."]]},
  theory:[["Mulvey","Objectification is exaggerated so the audience notices the male gaze rather than enjoying it"],["Ideology","Counter-ideology: feminism challenging the dominant idea that women should be decorative"],["Polysemy","Some viewers may still read the sexualised images straight: a negotiated or aberrant reading"],["Goodwin","Narrative and performance video, notions of looking, and a recurring star persona"]],
  tags:["Gender","Age","Objectification","Ideology","Audience readings","Archetypes & stereotypes"]},
-{id:"mags",core:1,title:"Pride (Nov 2015) and GQ (July 2016) covers",sector:"Magazine",info:"Pride: Naomie Harris · GQ: Dwayne ‘The Rock’ Johnson",drive:"",
+{id:"mags",core:1,title:"Pride (Nov 2015) and GQ (July 2016) covers",sector:"Magazine",info:"Pride: Naomie Harris · GQ: Dwayne ‘The Rock’ Johnson",drive:[["1gb5-UBKkmg9xbEBJ4dJmAUo2sROkDvZF","Open the GQ cover"]],
  why:"Your print text. Two covers side by side give you gender, ethnicity and design all at once.",
  reps:{gender:["b",["GQ: Dwayne Johnson as the masculine ideal, muscular, powerful and the highest-paid actor of 2016. (Conforms to hegemonic masculinity)","Pride: Naomie Harris featured for her Bond role as Moneypenny and her career success, a successful, confident woman. (Challenges)","Compare pose, costume, expression and cover lines: how would each star be represented if swapped onto the other magazine?"]],
   ethnicity:["s",["Pride is aimed at Black British women, a group under-represented on mainstream magazine covers. Its title suggests pride, strength and community. (Challenges)","Dwayne Johnson, of Black and Samoan heritage, is presented as an aspirational ideal for all men."]]},
@@ -803,7 +804,7 @@ const CS=[
  reps:{gender:["c",["A group of female assassins dressed as nuns strip to fetish-style outfits before attacking Agent 47. Slow motion and lingering camerawork objectify them. (Conforms)","Agent 47 is cold, powerful and in control: hegemonic masculinity.","Complaints said it glamorised violence against women and would appeal to teenage boys. Square Enix replied they were professional assassins attacking him, he acted in self-defence, it was fantasy and it was age-rated."]]},
  theory:[["Mulvey","Male gaze: the camera lingers on the women's bodies; voyeurism and scopophilia"],["Effects","Desensitisation and disinhibition; copycat fears; hypodermic needle vs active audience"],["Audience readings","Preferred: exciting action. Oppositional: a feminist reading of objectification"],["Uses & gratifications","Escapism and entertainment for gamers"]],
  tags:["Gender","Objectification","Effects of the media","Audience readings","Uses & gratifications"]},
-{id:"misfits",core:1,title:"Misfits (series 1 trailer)",sector:"TV",info:"2009 · E4",drive:"",
+{id:"misfits",core:1,title:"Misfits (series 1 trailer)",sector:"TV",info:"2009 · E4",drive:[["1rgmQQpRiQDow160PWQ98n0C9mFKoIGfE","Watch the trailer"]],
  why:"Five young offenders doing community service get superpowers after a storm. Our main text for the negative representation of youth.",
  reps:{age:["b",["Youth as anti-social: swearing, sex-obsessed and rebellious. Reflects research showing more than half of newspaper stories about teenage boys were about crime. (Conforms)","They are also the heroes we follow, so a negotiated reading sees them as sympathetic. (Both)"]],
   social:["c",["Young offenders in orange jumpsuits: the costume labels them as criminals and outsiders."]],
@@ -811,7 +812,7 @@ const CS=[
   gender:["c",["Kelly is a tough, aggressive working-class girl; Alisha is sexualised."]]},
  theory:[["Moral panic","Youth demonised in the media (‘hoodies’, ‘yobs’)"],["Cultivation","Repeated negative images shape how adults see young people"],["Hall","A constructed version of youth from adult producers"],["Genre","A hybrid of comedy-drama and superhero"]],
  tags:["Age","Social groups","Places","Effects of the media","Reality & re-presentation"]},
-{id:"fosters",core:0,title:"Foster's ‘Good Call’ – Garden Party advert",sector:"Advert",info:"Heineken UK · Brad and Dan campaign",drive:"",
+{id:"fosters",core:0,title:"Foster's ‘Good Call’ – Garden Party advert",sector:"Advert",info:"Heineken UK · Brad and Dan campaign",drive:[["1jmpA_GnQQ43fCrTDFJKpNrQBFHryTQ2S","Watch the advert"]],
  why:"An extra if you want an advert. Two laid-back Australians give advice to British callers. Our example for national identity.",
  reps:{places:["c",["National identity built from stereotypes: Australia as sunny, relaxed and beer-loving; Britain as awkward and buttoned-up.","Our own national identity is defined by difference from other nations."]],
   gender:["c",["Laddish, easy-going masculinity: men bonding over beer and banter."]]},
@@ -828,7 +829,9 @@ const THMAP=[["Stereotypes: conform or subvert (Dyer)",["b99","gt","pink","foste
 const csKnown=(()=>{try{return JSON.parse(localStorage.getItem("btecU1cs")||"[]")}catch(e){return[]}})();
 const csSave=()=>{try{localStorage.setItem("btecU1cs",JSON.stringify(csKnown))}catch(e){}};
 const csTitle=id=>CS.find(c=>c.id===id).title.replace(/ \(.*\)$/,"").replace(/,.*$/,"");
-const csLink=c=>c.drive?`<a class="watch" href="https://drive.google.com/file/d/${c.drive}/view" target="_blank" rel="noopener">${c.sector==="Magazine"||c.sector==="Comic"?"Open":"Watch"} in Google Drive ↗</a>`:`<span class="mono" style="color:var(--soft)">In your Unit 1 lesson folder</span>`;
+const dl=(id,l)=>`<a class="watch" href="https://drive.google.com/file/d/${id}/view" target="_blank" rel="noopener">${esc(l)} ↗</a>`;
+const csLink=c=>c.drive&&c.drive.length?`<div style="display:flex;flex-direction:column;gap:4px;align-items:flex-end">${c.drive.map(d=>dl(d[0],d[1])).join("")}</div>`:`<span class="mono" style="color:var(--soft)">Ask your teacher for this one</span>`;
+const MORE=[["Harry Brown (trailer)","Film","Old age challenged; youth gangs and estate as negative","1-Clm92PKsXYAxcY0gCqs9hPFmBJGCM4v"],["Specsavers advert","Advert","Older people stereotyped for humour","1vMSYvPiT78bRf-q-FiduuTj-dmalsKac"],["Young Apprentice (opening)","TV","Positive representation of youth: the counter to Misfits","12ack8ECkGZVbXgSdQzUakACqnQbIpBgw"],["Benefits Street","TV documentary","Social class and people on benefits; place (James Turner Street, Birmingham)","1wjTlK5C0quTjowXB2JcDiZVldArIgsvO"],["Charlie Brooker's Weekly Wipe (start to 7:30)","TV","A critique of how Benefits Street and ‘poverty porn’ re-present people","11Aq41imFwF1zc0VGhryeGD8w3d7hXkri"],["The Girl with the Dragon Tattoo (clip)","Film","Female stereotype subverted: Lisbeth Salander","1CawAAMAeOfmvo1qifM3W4AlINXvZ6CLf"],["Fifty Shades of Grey (trailer)","Film","Men: conforms and challenges","1lemc3SiOqqLHW5oOaQok5yY6Q7447-fV"],["Beyoncé ‘Heat’ perfume advert","Advert","Women: hyper-sexualised and airbrushed (male gaze)","1FA1GtwzbaF1Ah6wweB8YPCpBisGWT4kh"],["Reel Bad Arabs","Documentary","How Hollywood vilifies Arabs: ethnicity stereotyped","13NXbi8-9qiSTDUjYE63ksY66nppTNmD1"],["Indians on TV","TV","Representation of Indian people on screen","15mieH-senoP2rtm6lnRltOiZLXxhwpIV"],["Combinations","Short film","Ethnicity and how we judge people on sight","1epPZFZ6kpkIrjsDVX85T00ZuW_FeigUB"],["Express ‘crusade’ on Romanians","Newspaper","Ethnicity and immigration: hyperbole and xenophobia","1nBFsOtoy9sQ82SpggJ20DhS5WAWkkdup"]];
 const csGo=id=>{remember();if(!document.getElementById("cs-"+id)){$("#csf").value="";renderCS()}document.getElementById("cs-"+id).scrollIntoView({behavior:"smooth"})};
 const renderCS=()=>{const f=$("#csf").value;
  const hit=c=>!f||(f.startsWith("r:")?!!c.reps[f.slice(2)]:THMAP[+f.slice(2)][1].includes(c.id));
@@ -849,6 +852,7 @@ const renderMine=()=>{const mine=CS.filter(c=>csKnown.includes(c.id));
  $("#csmc").onclick=()=>copy(`BTEC Unit 1 – my case study bank\n${mine.map(c=>"• "+c.title).join("\n")||"(none ticked yet)"}\n\n`+REPS.map(([k,l])=>`${l}: ${mine.filter(c=>c.reps[k]).length}/3`).join("\n"))};
 $("#csf").innerHTML=`<option value="">Show all texts</option><optgroup label="Representation">${REPS.map(([k,l])=>`<option value="r:${k}">${l}</option>`).join("")}</optgroup><optgroup label="Theory question">${THMAP.map((t,i)=>`<option value="t:${i}">${esc(t[0])}</option>`).join("")}</optgroup>`;
 $("#csf").onchange=renderCS;
+$("#csmore").innerHTML=`<tr><th>Text</th><th>Type</th><th>Use it for</th><th></th></tr>`+MORE.map(m=>`<tr><td><b>${esc(m[0])}</b></td><td>${esc(m[1])}</td><td>${esc(m[2])}</td><td>${dl(m[3],/Express/.test(m[0])?"Open":"Watch")}</td></tr>`).join("");
 $("#csth").innerHTML=`<tr><th>If the question is about…</th><th>Use</th></tr>`+THMAP.map(t=>`<tr><td>${esc(t[0])}</td><td>${t[1].map(id=>`<button class="go" data-cs="${id}" style="margin:0 10px 0 0">${esc(csTitle(id))}</button>`).join("")}</td></tr>`).join("");
 $("#csth").querySelectorAll("[data-cs]").forEach(b=>b.onclick=()=>csGo(b.dataset.cs));
 
