@@ -113,7 +113,7 @@ input[type=search]{flex:1 1 220px}
 /* exam */
 .eq{margin-bottom:14px}
 .eqh{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
-.marks{font:800 15px Syne,sans-serif;background:var(--ink);color:var(--bg);border-radius:6px;padding:3px 9px;white-space:nowrap}
+.marks{font:700 14px "IBM Plex Sans",sans-serif;background:var(--ink);color:var(--bg);border-radius:6px;padding:3px 9px;white-space:nowrap}
 .eq .qt{font-weight:600;font-size:17px;margin-bottom:6px}
 .eq .ctx{font-size:14px;color:var(--soft);margin-bottom:10px}
 textarea{width:100%;min-height:120px;resize:vertical;line-height:1.5}
@@ -134,13 +134,16 @@ textarea{width:100%;min-height:120px;resize:vertical;line-height:1.5}
 .pat th,.pat td{padding:6px 8px;border:1px solid var(--line)}
 .pat td button{all:unset;cursor:pointer;display:block;line-height:1.3}
 .pat td button:hover{color:var(--goldd);text-decoration:underline}
-.pat td.C{background:light-dark(#fbf6e6,#221e14)}
-.pat td.A{background:light-dark(#f4e9e4,#2a1c18)}
-.pat td.B{background:light-dark(#e9eff3,#162026)}
-.pat td.D{background:light-dark(#ece9f3,#1e1a28)}
-.key{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;margin:-8px 0 22px}
-.key span::before{content:"";display:inline-block;width:12px;height:12px;border:1px solid var(--line);margin-right:6px;vertical-align:-1px}
-.key .C::before{background:light-dark(#fbf6e6,#221e14)}.key .A::before{background:light-dark(#f4e9e4,#2a1c18)}.key .B::before{background:light-dark(#e9eff3,#162026)}.key .D::before{background:light-dark(#ece9f3,#1e1a28)}
+:root{--aC:light-dark(#ffd65c,#6b5410);--aA:light-dark(#ffab91,#6e2a17);--aB:light-dark(#8fd3ff,#124a6b);--aD:light-dark(#c9a8ff,#45297a)}
+.pat td{color:var(--ink);font-weight:500}
+.pat td.C{background:var(--aC)}
+.pat td.A{background:var(--aA)}
+.pat td.B{background:var(--aB)}
+.pat td.D{background:var(--aD)}
+.key{display:flex;flex-wrap:wrap;gap:10px 18px;font-size:14px;margin:0 0 28px}
+.key span{display:inline-flex;align-items:center}
+.key span::before{content:"";display:inline-block;width:16px;height:16px;border-radius:4px;margin-right:7px}
+.key .C::before{background:var(--aC)}.key .A::before{background:var(--aA)}.key .B::before{background:var(--aB)}.key .D::before{background:var(--aD)}
 .gb{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:10px 0}
 .gb div{background:var(--bg);border-radius:6px;padding:4px 6px;text-align:center;font-size:13px}
 .gb b{display:block;font:800 18px Syne,sans-serif}
@@ -150,8 +153,8 @@ textarea{width:100%;min-height:120px;resize:vertical;line-height:1.5}
 .exm{border-top:1px solid var(--line);padding-top:10px;margin-top:10px}
 .exm .resp{border-left:3px solid var(--line);padding:6px 12px;font-style:italic;color:var(--soft);margin-top:6px}
 .exm .resp p{margin:0 0 8px}
-.mk{font:800 14px Syne,sans-serif;border-radius:6px;padding:2px 8px;white-space:nowrap}
-.mk.hi{background:var(--grnbg);color:var(--grn)}.mk.lo{background:var(--redbg);color:var(--red)}
+.mk{font:700 14px "IBM Plex Sans",sans-serif;border-radius:6px;padding:2px 8px;white-space:nowrap}
+.mk.hi{background:#1f9d55;color:#fff}.mk.lo{background:#e4572e;color:#fff}
 .self{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .self input{width:4.5em;font:16px "IBM Plex Sans",sans-serif;padding:8px;border:1.5px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
 .sitbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--head);color:#f4efe4;border-radius:10px;padding:12px 16px;margin-bottom:14px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
@@ -170,7 +173,7 @@ textarea{width:100%;min-height:120px;resize:vertical;line-height:1.5}
 .bq{margin-bottom:26px}
 .bq h3{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:baseline;border-bottom:3px solid var(--gold);padding-bottom:6px}
 .bq h3 span{font:13px "IBM Plex Mono",monospace;color:var(--soft);font-weight:400}
-.brow{display:grid;grid-template-columns:8.5em 4.5em minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line);align-items:start}
+.brow{display:grid;grid-template-columns:8.5em max-content minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line);align-items:start}
 .brow .src{font:600 13px "IBM Plex Mono",monospace;color:var(--goldd)}
 .brow.old .src{color:var(--soft)}
 .go{all:unset;cursor:pointer;color:var(--goldd);font-weight:600;font-size:14px;text-decoration:underline;margin-left:6px;white-space:nowrap}
@@ -185,7 +188,7 @@ textarea{width:100%;min-height:120px;resize:vertical;line-height:1.5}
 .csm tr.tot td,.csm tr.tot th{font-weight:700;border-top:2px solid var(--gold)}
 .csm input{width:20px;height:20px;accent-color:var(--gold)}
 .v{font:600 12px "IBM Plex Mono",monospace;padding:2px 7px;border-radius:99px;white-space:nowrap}
-.v.c{background:var(--redbg);color:var(--red)}.v.s{background:var(--grnbg);color:var(--grn)}.v.b{background:var(--goldbg);color:var(--goldd)}
+.v.c{background:#e4572e;color:#fff}.v.s{background:#1f9d55;color:#fff}.v.b{background:#f2b705;color:#14120f}
 .cs{margin-bottom:14px}
 .csrep{border-left:4px solid var(--gold);padding:4px 0 2px 12px;margin:10px 0}
 .csrep ul{margin:6px 0 0;padding-left:18px}
@@ -365,7 +368,7 @@ nav button[aria-current=true]{background:var(--gold);color:#14120f}
  <p class="lead">Every question from the last five papers with Pearson's mark scheme, what the examiner said, and real learner answers with the marks they got. Each question links to its product in Google Drive, so you can watch it side by side with this page.</p>
  <h3>What comes up where</h3>
  <p class="mono" style="color:var(--soft)">The paper follows the same shape every time. Tap a cell to open that question.</p>
- <div class="scroll" style="margin-bottom:26px"><table class="pat" id="pat"></table></div>
+ <div class="scroll" style="margin-bottom:12px"><table class="pat" id="pat"></table></div>
  <div class="grid g3" id="series" style="margin-bottom:26px"></div>
  <div id="sit" hidden></div>
  <div id="pfilters">
@@ -744,7 +747,7 @@ const jumpQ=(sid,n)=>{$("#fs").value=sid;$("#ft").value="";$("#fg").value="";$("
 const initPapers=()=>{QS=PP.flatMap(s=>s.qs.map(q=>({...q,sid:s.id,slabel:s.label})));
  const order=[...PP].reverse();
  $("#pat").innerHTML=`<tr><th>Q</th>${order.map(s=>`<th>${esc(s.label)}</th>`).join("")}</tr>`+[...Array(12)].map((_,i)=>{const q0=PP[0].qs[i];return`<tr><th>Q${i+1}<br><span class="mono">${q0.m} marks</span></th>${order.map(s=>{const q=s.qs[i];return`<td class="${q.area[0]||""}"><button data-j="${s.id}" data-n="${q.n}">${esc(q.tags.join(", ")||TYPES[q.t])}</button></td>`}).join("")}</tr>`}).join("");
- $("#pat").insertAdjacentHTML("afterend",`<div class="key">${Object.entries(AREAKEY).map(([k,v])=>`<span class="${k}">${v}</span>`).join("")}</div>`);
+ $("#pat").parentElement.insertAdjacentHTML("afterend",`<div class="key">${Object.entries(AREAKEY).map(([k,v])=>`<span class="${k}">${v}</span>`).join("")}</div>`);
  $("#pat").querySelectorAll("button[data-j]").forEach(b=>b.onclick=()=>{remember();jumpQ(b.dataset.j,+b.dataset.n)});
  $("#series").innerHTML=order.map(s=>`<div class="card"><h3>${esc(s.label)}</h3><p class="mono" style="margin:0 0 6px">${esc(s.window)}</p><p style="font-size:14px;margin:0">${s.products.map(p=>prodLink(s.id,p)).join("<br>")}</p><div class="gb">${["D","M","P","N"].map(k=>`<div><b>${s.gb[k]}</b>${{D:"Dist",M:"Merit",P:"Pass",N:"Near"}[k]}</div>`).join("")}</div><button class="btn gold" data-sit="${s.id}" style="width:100%">Sit this paper</button></div>`).join("");
  $("#series").querySelectorAll("[data-sit]").forEach(b=>b.onclick=()=>{remember();sit(b.dataset.sit)});
